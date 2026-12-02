@@ -3,10 +3,10 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Bujqësinë, Ushqimin dhe Zhvillimin Rural, 2026-04-08</title>
-        <title type="main" xml:lang="en">Parliament of Albania, Committee on Agriculture, Food and Rural Development, 2026-04-08</title>
+        <title type="main" xml:lang="sq">Kuvendi i Shqipërisë, Komisioni për Evropën dhe Punët e Jashtme, 2026-04-08</title>
+        <title type="main" xml:lang="en">Parliament of Albania, Committee on Europe and Foreign Affairs, 2026-04-08</title>
         <meeting corresp="#AL_ORG_PARL" n="XI" ana="#parla.uni #parla.term #KUV.XI">Legjislatura XI</meeting>
-        <meeting corresp="#AL_ORG_PARL_COM_BUZH" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
+        <meeting corresp="#AL_ORG_PARL_COM_KEPJ" ana="#parla.committee.standing #parla.meeting.committee">Mbledhje komisioni</meeting>
         <respStmt>
           <resp xml:lang="sq">Përgatitur nga</resp>
           <resp xml:lang="en">Prepared by</resp>
@@ -21,10 +21,10 @@
         <edition>5.0</edition>
       </editionStmt>
       <extent>
-        <measure unit="speeches" quantity="41" xml:lang="sq">41 fjalime</measure>
-        <measure unit="speeches" quantity="41" xml:lang="en">41 speeches</measure>
-        <measure unit="words" quantity="6899" xml:lang="sq">6899 fjalë</measure>
-        <measure unit="words" quantity="6899" xml:lang="en">6899 words</measure>
+        <measure unit="speeches" quantity="20" xml:lang="sq">20 fjalime</measure>
+        <measure unit="speeches" quantity="20" xml:lang="en">20 speeches</measure>
+        <measure unit="words" quantity="5979" xml:lang="sq">5979 fjalë</measure>
+        <measure unit="words" quantity="5979" xml:lang="en">5979 words</measure>
       </extent>
       <publicationStmt>
         <publisher>Kuvendi i Shqipërisë; CLARIN ERIC</publisher>
@@ -39,7 +39,7 @@
       <sourceDesc>
         <bibl>
           <title type="main" xml:lang="sq">Procesverbal i Kuvendit të Shqipërisë</title>
-          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610091128551357Procesverbal datë 8.4.2026.pdf</idno>
+          <idno type="URI">https://kuvendiwebfiles.blob.core.windows.net/webfiles/202610051255505422Procesverbal dt. 8.4.2026 pj.2.pdf</idno>
           <date when="2026-04-08">2026-04-08</date>
         </bibl>
       </sourceDesc>
@@ -55,9 +55,8 @@
           <tagUsage gi="body" occurs="1" />
           <tagUsage gi="div" occurs="1" />
           <tagUsage gi="note" occurs="1" />
-          <tagUsage gi="u" occurs="41" />
-          <tagUsage gi="seg" occurs="234" />
-          <tagUsage gi="vocal" occurs="26" />
+          <tagUsage gi="u" occurs="20" />
+          <tagUsage gi="seg" occurs="170" />
         </namespace>
       </tagsDecl>
     </encodingDesc>
@@ -82,399 +81,215 @@
   <text ana="#reference">
     <body>
       <div type="debateSection">
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u1" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg1">Mirdita, të nderuar kolegë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg2">Fillojmë mbledhjen e Komisionit për Bujqësinë, Ushqimin dhe Zhvillimin Rural për ditën e sotme.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg3">Në rendin e ditës kemi tri pika: miratimi i kalendarit të punimeve të komisionit për periudhën 13 - 30 prill 2026; projektligji “Për ratifikimin e protokollit shtesë 7 për zgjidhjen e mosmarrëveshjeve të marrëveshjes për amendimin dhe aderimin në Marrëveshjen e Tregtisë së Lirë të Evropës Qendrore, ratifikuar me ligjin nr. 9696, datë 21.3.2007”. Për këtë projektligj ne jemi komision për dhënie mendimi, kurse relator është zoti Saimir Hasalla.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg4">Pika e tretë e rendit të ditës është projektligji “Për ratifikimin e marrëveshjes ndërmjet Këshillit të Ministrave të Republikës së Shqipërisë dhe qeverisë së Republikës Federale të Gjermanisë mbi bashkëpunimin teknik 2024, për projektin “Green Vjosa” (Vjosa e gjelbër), Zhvillim rajonal i gjelbër dhe gjithëpërfshirës në zonën e ujëmbledhësit në Parkun Kombëtar të Vjosës”. Për këtë projektligj ne jemi komision për dhënie mendimi, kurse relator është kolegu Genti Lakollari.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg5">Kush është dakord me rendin e ditës?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg6">Kalojmë në miratimin e kalendarit të punimeve për periudhën 13-30 prill 2026. Kush është dakord? Dakord. Vërejtje nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg7">Futemi në projektligjin “Për ratifikimin e protokollit të shtesë 7 për zgjidhjen e mosmarrëveshjeve të marrëveshjes për amendimin dhe aderimin në Marrëveshjen e Tregtisë së Lirë të Evropës Qendrore, ratifikuar me ligjin nr.. 9696.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg8">Nga Ministria e Ekonomisë dhe Inovacionit kemi prezent zotin Enkelejd Musabelliu, zëvendësministër; zonjën Mejvis Bajollari, drejtore e Përgjithshme; zonjën Alketa Vejseli, drejtore e Çështjeve të Tregtisë së Jashtme; zoti Rudolf Papa, këshilltar; zoti Enea Beqiri, këshilltar. U lutem përfaqësuesve të ministrisë, në rast se e kanë të mundur, ta rishikojnë përkthimin e titullit se nuk është edhe aq shqip: “mosmarrëveshje e marrëveshjes për amendim dhe aderimit në Marrëveshjen e Tregtisë së Lirë të Evropës”.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg9">Zoti zëvendësministër, besoj se nëse ju do ta kishit marrë personalisht këtë punë, do të ishte bërë një përkthim më cilësor i titullit.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u1" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg1">Mirëdita, të nderuar kolegë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg2">Fillojmë mbledhjen e Komisionit për Evropën dhe Punët e Jashtme meqenëse plotësohet kuorumi i nevojshëm për vazhdimin e këtij takimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg3">Siç jeni njoftuar, sot do të zhvillojmë një seancë dëgjimore me dy kandidatët për krerë të misioneve diplomatike: me zonjën Albana Dautllari, në detyrën e ambasadores së jashtëzakonshme dhe fuqiplotë të Republikës së Shqipërisë, në misionin e Republikës së Shqipërisë pranë Bashkimit Evropian, dhe me zotin Gazmend Barbullushi, në detyrën e ambasadorit të jashtëzakonshëm dhe fuqiplotë të Republikës së Shqipërisë në Mbretërinë e Belgjikës, rezident, dhe ambasadorit të jashtëzakonshëm dhe fuqiplotë të Republikës së Shqipërisë në Dukatin e Madh të Luksemburgut, jorezident.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg4">Të ftuar kemi zëvendësministren për Evropën dhe Punët e Jashtme, kolegen Megi Fino, së bashku me dy kandidatët për krerë të misioneve diplomatike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg5">Unë do t’ia jap menjëherë fjalën zëvendësministres, për të na bërë prezantimin e parë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u2" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg10">Faleminderit, i nderuar kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg11">Në fakt, çështja për marrëveshjen e aderimit konsultohet me Ministrinë e Jashtme dhe me departamentin ligjor në Kryeministri, ndaj dhe ne i qëndrojmë strikt kësaj, por do të shohim mundësinë e rishikimit, për ta bërë pak më të thjeshtë dhe më të qartë.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u2" ana="#guest" who="#AL_PERS_MegiFino">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg6">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg7">Të nderuar anëtarë të komisionit,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg8">Kam kënaqësinë të prezantoj sot para jush kandidaturën e zonjës Albana Dautllari për ambasadore të jashtëzakonshme dhe fuqiplotë të Republikës së Shqipërisë në misionin e përhershëm pranë Bashkimit Evropian, në përputhje me pikën 4 të nenit 37 të ligjit nr. 24/2026, “Për shërbimin e jashtëm në Republikën e Shqipërisë”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg9">Zonja Albana Dautllari është diplomate karriere me mbi 25 vjet përvojë dhe me një profil të spikatur në marrëdhëniet ndërkombëtare dhe diplomacinë shumëpalëshe.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg10">Aktualisht ajo ushtron detyrën e ambasadores së Republikës së Shqipërisë në Mbretërinë e Belgjikës, njëkohësisht jorezidente edhe në Luksemburg, ku e përfaqëson vendin në nivele të larta dhe koordinon marrëdhëniet dypalëshe dhe shumëpalëshe me fokus të veçantë në procesin e integrimit evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg11">Më herët zonja Dautllari ka shërbyer si ambasadore në Suedi, ku ka mbuluar Finlandën, Norvegjinë dhe Islandën, si dhe ka qenë zëvendëspërfaqësuese e përhershme e Shqipërisë në OKB, në Nju Jork gjatë mandatit të Shqipërisë në Këshillin e Sigurimit, ku ka kontribuar drejtpërdrejt në përfaqësimin dhe avancimin e interesave kombëtare në forumin e nivelit më të lartë ndërkombëtar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg12">Ajo ka mbajtur, gjithashtu, detyrën e përfaqësueses së përhershme pranë Këshillit së Evropës në Strasburg, duke udhëhequr angazhimin e Shqipërisë në këtë organizatë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg13">Në Ministrinë për Evropën dhe Punët e Jashtme zonja Dautllari ka mbajtur poste drejtuese si: drejtoreshë e Protokollit të Shtetit, drejtoreshë për rajonet strategjike, si: Amerika, Azia dhe Afrika, si dhe drejtoreshë e diplomacisë ekonomike dhe publike, duke dëshmuar aftësi të spikatura menaxheriale dhe analitike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg14">Është diplomuar për drejtësi në universitetin e Sofjes, me specializim në të drejtën ndërkombëtare dhe marrëdhëniet ndërkombëtare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg15">Duke u bazuar në këtë përvojë të gjerë dhe të konsoliduar, zonja Albana Dautllari përfaqëson një kandidaturë shumë të kualifikuar për këtë pozicion kyç në një moment vendimtar për avancimin e procesit të integrimit evropian të Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg16">Ministria për Evropën dhe Punët e Jashtme i kërkon këtij komisioni të nderuar mbështetjen për këtë kandidaturë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg17">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u3" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg12">Që në fillim thuhet: “ratifikimi e protokollit shtesë 7”. Të paktën e bëni nr. 7”, se nuk qëndron as 7. Lëre pastaj “mosmarrëveshjes së marrëveshjes për aderim dhe amendim në Marrëveshjen e Tregtisë së Lirë”. E vetmja gjë që qëndron është “tregtia e lirë”.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg13">Megjithatë, fjala për ju, zoti zëvendësministër.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u3" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg18">Faleminderit, zonja zëvendësministre!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg19">Fjala për ju, zonja Dautllari.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u4" ana="#regular" who="#AL_PERS_EnkelejdMusabelliu">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg14">Shumë faleminderit, i nderuar kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg15">Projektligji i sotëm ka për synim ratifikimin e protokollit shtesë nr. 7 për zgjidhjen e mosmarrëveshjeve, i bërë në Beograd, më 9 tetor të vitit 2024.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg16">Miratimi i këtij protokolli është një nga hapat kyç në zbatim të planit të veprimit 2021-2024 për krijimin e tregut të përbashkët rajonal në kuadër të Procesit të Berlinit, si dhe një masë për adresimin e pengesave jotarifore nëpërmjet miratimit të një mekanizmi efikas dhe efektiv për zgjidhjen e mosmarrëveshjeve brenda CEFTA-s. Protokolli shtesë nr. 7 synon të ndryshojë nenet përkatëse të CEFTA-s, duke zëvendësuar rregullat ekzistuese për zgjidhjen e mosmarrëveshjeve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg17">Ky mekanizëm përfshin procedura të ndryshme, si konsultime, ndërmjetësim dhe procedura të zgjidhjes së mosmarrëveshjeve nga ana e panelit dhe arbitrazhi opsional i detyrueshëm për rishikim të vendimeve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg18">Risia kryesore e këtij protokolli qëndron në krijimin e një procedure të mirëpërcaktuar dhe të qartë për gjykimin e pavarur të mosmarrëveshjeve, e cila nuk kërkon verifikim politik.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg19">Ky mekanizëm i përmirësuar është i bazuar në rregulla, i pavarur, i paanshëm dhe mundëson përputhshmërinë me marrëveshjet dhe garantimin e zbatimit të vendimeve të CEFTA-s. Një mekanizëm i tillë do të rrisë perspektivat për integrim të mëtejshëm midis palëve të CEFTA-s, duke zgjidhur mosmarrëveshjet në mënyrë të parashikueshme dhe duke shmangur mosmarrëveshjet dhe konflikte të mëtejshme tregtare. Në këtë mënyrë përmirësohet dhe perceptimi i rajonit të CEFTA-s si një mjedis tërheqës për thithjen e investimeve dhe të bërit biznes në dobi të të gjitha vendeve që janë palë në CEFTA.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg20">Reformimi i sistemit ekzistues është i nevojshëm, pasi mosmarrëveshjet tregtare duhet të zgjidhen për të shmangur efektin negativ që ndikon në integrimin e përgjithshëm dhe marrëdhëniet ndërmjet palëve të CEFTA-s. Kjo duhet të arrihet përmes një zgjidhjeje të thjeshtë, efikase dhe efektive.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg21">Përfitimet dhe përparësitë e sistemit të zgjidhjes së mosmarrëveshjeve përfshijnë efikasitetin, drejtësinë dhe transparencën, krijohen precedentët për çështjet e ardhshme, si dhe forcimi i integrimit ekonomik rajonal.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg22">Zbatimi i këtij protokolli do të sjellë efekte financiare në buxhetin e shtetit vetëm në rastet kur Shqipëria është pjesë e një procesi për zgjidhjen e mosmarrëveshjeve, si dhe palë kërkuese, palë përgjegjëse ose palë e tretë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg23">Këto efekte do të përballohen brenda tavaneve buxhetore të miratuara në ligjin vjetor të buxhetit për institucionet përkatëse, pa krijuar detyrime buxhetore shtesë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg24">Ky protokoll do të hyjë në fuqi pasi të gjitha palët të kenë depozituar instrumentet e tyre të ratifikimit, pranimit ose miratimit pranë depozitarit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg25">Nëse protokolli nuk ka hyrë në fuqi për të gjitha palët brenda 3 vjetëve nga miratimi i tij, ai duhet të hyjë në fuqi në ditën e 30 pas depozitimit të instrumentit të pestë të ratifikimit, pranimit ose miratimit dhe do të zbatohet për ato palë që kanë depozituar instrumentin e tyre.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg26">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u4" ana="#guest" who="#AL_PERS_AlbanaDautllari">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg20">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg21">I nderuar zoti kryetar,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg22">Të nderuar anëtarë të komisionit,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg23">Më lejoni që në fillim të shpreh mirënjohjen time të sinqertë për Kryeministrin dhe ministrin për Evropën dhe Punët e Jashtme për besimin e dhënë dhe për nominimin tim në postin e ambasadores pranë misionit të Republikës së Shqipërisë në Bashkimin Evropian!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg24">Kam pasur kënaqësinë dhe nderin të paraqitem para këtij komisioni edhe në raste të mëparshme, në kuadër të detyrave që kam mbuluar. Megjithatë, ky nominim përbën një nder të veçantë, si dhe përgjegjësinë më të madhe se çdo detyrë që kam ushtruar deri më sot. Kësisoj, është privilegj për mua të jem sot këtu dhe të ndaj me ju vizionin tim, në një moment kaq të rëndësishëm për Shqipërinë dhe për vetë Bashkimin Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg25">Gjatë 25 vjetëve në shërbimin diplomatik kam pasur privilegjin të përfaqësoj vendin në role dhe mjedise të ndryshme ndërkombëtare, kryesisht pranë organizatave ndërkombëtare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg26">Kam qenë pjesë e ekipit tonë në NATO në momentin historik të anëtarësimit të Shqipërisë dhe do të dëshiroja që një moment i tillë të përsëritej edhe në procesin e integrimit në Bashkimin Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg27">Gjithashtu, kam punuar me përkushtim për të promovuar interesat e Shqipërisë dhe për të forcuar marrëdhëniet dypalëshe e shumëpalëshe, përfshirë edhe përvojën e pashlyeshme gjatë mandatit të Shqipërisë në Këshillin e Sigurimit të OKB-së.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg28">Këto vite më kanë formuar profesionalisht dhe më kanë bindur se diplomacia është, mbi të gjitha, ndërtim besimi, dialog i vazhdueshëm dhe përfaqësim dinjitoz i interesave kombëtare. Ato më kanë përgatitur për ta marrë këtë detyrë me përgjegjësi të lartë dhe me një vizion të qartë për të ardhmen evropiane të vendit tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg29">Sot Shqipëria ndodhet në një fazë vendimtare të procesit të integrimit evropian. Aspirata për anëtarësimin në Bashkimin Evropian është një projekt kombëtar i mbështetur gjerësisht nga qytetarët.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg30">Ky nuk është thjesht një vizion apo perspektivë, por një proces konkret, i strukturuar dhe i orientuar drejt rezultateve. Megjithatë, mbetet një proces që kërkon përkushtim të vazhdueshëm, rezultate të prekshme dhe besueshmëri të plotë para partnerëve tanë evropianë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg31">Në këtë kontekst, roli i ambasadorit të Shqipërisë pranë Bashkimit Evropian është thelbësisht strategjik, ai kërkon angazhim të vazhdueshëm, aftësi të forta negociuese dhe një prani aktive në një mjedis kompleks institucional dhe politik.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg32">Nëse më besohet kjo detyrë, do të përqendrohem në disa prioritete kryesore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg33">Së pari, në avancimin e procesit të negociatave për anëtarësim dhe mbylljen progresive të kapitujve. Në kuadër të ekipit negociues, komisioni ka një rol kyç, ndaj do të punoj për të promovuar reformat dhe për të ndërtuar besim me shtetet anëtare. Progresi ynë duhet të jetë i matshëm, i qëndrueshëm dhe i pakthyeshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg34">Së dyti, në forcimin e pranisë dhe i zërit të Shqipërisë në Bruksel. Përvoja ime më ka treguar se ndikimi ndërtohet mbi besueshmëri, profesionalizëm dhe marrëdhënie të forta. Do të punoj për të konsoliduar lidhjet me institucionet evropiane dhe me partnerët tanë strategjikë, duke siguruar që Shqipëria të jetë një aktore aktive dhe e respektuar.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg35">Së treti, në promovimin e një imazhi të qartë dhe pozitiv të Shqipërisë. Vendi ynë ka bërë përparime të rëndësishme dhe këto duhet të komunikohen në mënyrë të vazhdueshme dhe të besueshme. Shqipëria duhet të perceptohet si një partnere serioze, e qëndrueshme dhe me një perspektivë të qartë anëtarësimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg36">Së katërti, në kontributin e prioriteteve strategjike të Bashkimit Evropian, përfshirë misionet e veçanta ku Shqipëria merr pjesë apo ku mund të bëjë më shumë. Në një kohë sfidash gjeopolitike, Shqipëria ka dëshmuar se është një partnere e besueshme dhe konstruktive, e rreshtuar plotësisht në politikën e jashtme dhe të sigurisë së BE-së.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg37">Një rëndësi të veçantë do t’i kushtoj, gjithashtu, bashkëpunimit rajonal në Bruksel dhe sidomos me misionin e Kosovës. Stabiliteti dhe zhvillimi i Ballkanit Perëndimor janë thelbësorë për të ardhmen e Evropës dhe Shqipëria duhet të vazhdojë të luajë një rol aktiv dhe konstruktiv në këtë drejtim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg38">Të nderuar anëtarë të komisionit,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg39">Ky është një moment vendimtar, sepse Bashkimi Evropian po përballet me sfida të mëdha, por edhe me mundësi të reja. Procesi i zgjerimit është rikthyer si një prioritet strategjik dhe Shqipëria duhet të jetë e gatshme për ta përmbushur këtë mundësi me seriozitet dhe përkushtim.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg40">Pas 25 vjetësh në shërbimin diplomatik, mbetem thellësisht e motivuar për t’i shërbyer vendit tim, duke sjellë me vete përvojë, njohuri dhe një përkushtim të palëkundur për ta përfaqësuar Shqipërinë me dinjitet dhe për të avancuar në rrugën e saj evropiane.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg41">Nëse më jepet besimi për këtë detyrë, do të angazhohem maksimalisht për ta përmbushur këtë mision me integritet, profesionalizëm dhe përgjegjësi të lartë. Do të jem e gatshme të punoj ngushtë me të gjithë ju dhe të mbështetem në bashkëpunimin tuaj për ta arritur këtë objektiv të përbashkët.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg42">Faleminderit për vëmendjen dhe besimin tuaj!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u5" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg27">Faleminderit, zoti zëvendësministër!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg28">Fjalën e ka kolegu relator, zoti Hasalla.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u5" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg43">Faleminderit, zonja Dautllari!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg44">Zonja Fino, mund të vazhdoni me prezantimin e zotit Barbullushi, pastaj kalojmë në pyetje dhe diskutime.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u6" ana="#regular" who="#AL_PERS_SaimirHasalla">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg29">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg30">Faleminderit, zoti zëvendësministër për prezantimin!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg31">Shkurtimisht, dua të them dy fjalë. Qëllimi i këtij protokolli shtesë 7 krijon një mekanizëm të ri zgjidhjeje mosmarrëveshjesh tregtare midis palëve në mënyrë efikase dhe të paanshme, i frymëzuar nga modelet e OBT-së dhe BE-së. Ky protokoll mbulon procedurat e konsultimit, ndërmjetësimit dhe arbitrazhit të zbatuar për pajtueshmërinë, duke synuar të nxisë tregtinë dhe investimet rajonale.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg32">Protokolli shtesë 7 synon të zëvendësojë rregullat e deritanishme me një mekanizëm të ri dhe të përmirësuar lidhur me konsultimet, ndërmjetësimet dhe procedurat e zgjidhjes së mosmarrëveshjeve, duke i bërë pjesë integrale e CEFTA 2006 dhe duke shfuqizuar dhe zëvendësuar nenet 42 dhe 43 të CEFTA 2006 dhe anekset 8 dhe 9 të CEFTA 2006. Kjo vjen si nevojë për përcaktimin e një procedure të qartë për gjykimin e pavarur të mosmarrëveshjeve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg33">Projektligji është hartuar në frymën e standardeve ndërkombëtare, përkatësisht nga modelet e OBT-së dhe BE-së, për sa lidhet me procedurat e konsultimit, ndërmjetësimit dhe arbitrazhit, duke synuar të nxisë tregtinë dhe investimet rajonale në kuadër të marrëveshjeve të CEFTA-s. Duke marrë parasysh rëndësinë e këtij projektligji, ftoj të gjithë kolegët që ta miratojmë atë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg34">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u6" ana="#guest" who="#AL_PERS_MegiFino">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg45">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg46">Të nderuar anëtarë,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg47">Kam kënaqësinë, gjithashtu, të paraqes para jush kandidaturën e zotit Gazmend Barbullushi për ambasador të jashtëzakonshëm dhe fuqiplotë të Republikës së Shqipërisë në Mbretërinë e Belgjikës, rezident, dhe në Dukatin e Madh të Luksemburgut, jorezident, në përputhje me pikën 4 të nenit 37 të ligjit nr. 24/2026 “Për shërbimin e jashtëm në Republikën e Shqipërisë”.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg48">Zoti Barbullushi është një diplomat karriere me mbi tre dekada përvojë në shërbimin e jashtëm shqiptar, me një profil të konsoliduar si në dimensionin dypalësh, ashtu edhe në atë shumëpalësh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg49">Karrierën e tij e ka nisur në Drejtorinë për Evropën, për të vijuar më pas në struktura të ndryshme të ministrisë, përfshirë Drejtorinë e Shtypit dhe atë të Çështjeve Konsullore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg50">Aktualisht, që prej vitit 2023, ai mban detyrën e Drejtorit të Përgjithshëm për Çështjet Politike dhe Strategjike në Ministrinë për Evropën dhe Punët e Jashtme, ku ka drejtuar konsultime të rëndësishme dypalëshe dhe grupe pune me impakt në politikën e jashtme të vendit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg51">Më herët zoti Barbullushi ka shërbyer si ambasador i Republikës së Shqipërisë në Mbretërinë e Spanjës, rezident, dhe në Andora, Marok dhe Mauritania, jorezident, gjatë periudhës 2019 – 2023.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg52">Gjithashtu, ka mbajtur detyrën e sekretarit të Përgjithshëm të Ministrisë për Evropën dhe Punët e Jashtme, në vitet 2016 - 2019, duke kontribuar në forcimin e kapaciteteve institucionale dhe koordinimin e politikave të jashtme.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg53">Në periudhën 2009 - 2014 zoti Barbullushi ka shërbyer si ambasador në Mbretërinë e Holandës dhe si përfaqësues i përhershëm pranë Organizatës për Ndalimin e Armëve Kimike në Hagë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg54">Duke vlerësuar përvojën e tij të gjerë dhe ekspertizën diplomatike, Ministria për Evropën dhe Punët e Jashtme i kërkon këtij komisioni të nderuar mbështetjen për këtë kandidaturë, në funksion të forcimit të mëtejshëm të marrëdhënieve dypalëshe dhe avancimit të interesave tona strategjike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg55">Ju faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u7" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg35">Faleminderit, koleg!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg36">Atëherë, hapim pjesën e pyetjeve dhe diskutimeve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg37">Ka ndonjë pyetje, megjithëse çështja është e thjeshtë? Pyetje s’ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg38">Zoti Mziu, fjala për ju për komente.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u7" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg56">Faleminderit, zonja Zëvendësministre!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg57">Fjala për ju zoti Barbullushi.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u8" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg39">I dëgjuam si përfaqësuesin e qeverisë, ashtu edhe relatorin, por nuk pamë ndonjë gjë konkrete se cilat do të ishin përfitimet, sepse duke lexuar edhe titullin “mosmarrëveshjeve të marrëveshjes së tregtisë së lirë”, ia kalojnë edhe “Portokallisë” në këtë drejtim. Pra, edhe qytetarët, por edhe vetë ne nuk jemi të qartë se cilat do të jenë përfitimet e drejtpërdrejta.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg40">Normalisht, CEFTA është një strukturë shumë e rëndësishme edhe për Shqipërinë, por cilat do të jenë përfitimet që ne do të kemi në mënyrë të drejtpërdrejtë?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg41">E dyta, unë nuk jam kundër nënshkrimit të kësaj marrëveshjeje, por ajo që mbetet shqetësuese për qeverinë, për qytetarët shqiptarë, por edhe për fermerët, duke qenë se ky është Komisioni i Bujqësisë, është situata që ne po kalojmë. Pra, sa herë që ne heqim këto barriera në raport me vendet e tjera, aq më inferior ndihet fermeri shqiptar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg42">Vetëm muajin që kaloi eksporti i zarzavateve në Shqipëri rë me 31%, kurse ai i frutave me 27%. Pra, një e treta e eksporteve është në rënie krahasuar me një muaj më përpara. Nëse i referohemi importeve...</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg43">Pra, jo se është ulur konsumi apo kërkesa për jashtë, përkundrazi, konsumi po rritet akoma më tej. Pra, kjo do të thotë që importi i zarzavateve është rritur me 23% dhe ai i frutave me 21%.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg44">Pra, sa herë që ne bëjmë marrëveshje, siç ishte edhe një marrëveshje që bëmë pak ditë më parë me Turqinë, e vendos fermerin në kushte më të pabarabarta, sepse në Shqipëri nuk ka një mbështetje reale për bujqësinë, që do të thotë se subvencionet janë minimaliste në raport me vendet e rajonit. Ne kemi paketën fiskale më të lartë në rajon dhe më pak konkurruese në Evropë. Ndaj, si mundet një qytetar të punojë në bujqësi apo në blegtori kur ai konkurrohet nga tregu?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg45">Sot jemi i vetmi vend në botë që jepet 0 lek për bujqësinë për shkak të rritjes së çmimit të naftës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg46">Unë ju ftoj, edhe kolegët e mazhorancës, të shkojmë ku të doni: në fushat e qarkut të Dibrës, të Lezhës, të Shkodrës, të Fierit, apo kudo, dhe do të shikoni që toka nuk punohet sepse çmimi i naftës ka arritur 2240 lekë për litër.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg47">Kush është ai fermer që e blen naftën kaq shtrenjtë që të mbjellë tokën, ndërkohë që vendet e rajonit edhe për konsumatorin e thjeshtë e ka minimalisht 40% më pak çmimin e karburantit. Ndërkohë, përveçse bujqësia subvencionohet në vendet e rajonit, i jepet naftë me çmim shumë herë më të lirë sesa në Shqipëri.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg48">Pra, ne po e mbysim ekonominë shqiptare dhe veçanërisht bujqësinë për shkak të taksave të larta që kemi, madje dhe buxhetin e shtetit. Po të shkosh në të gjitha pikat doganore që lidhen me Maqedoninë, Kosovën dhe Malin e Zi, ka qindra-mijëra makina që shkojnë në ato vende për t’u furnizuar me naftë dhe për t’i sjellë kontrabandë në Shqipëri në një farë mënyre. Dikujt nga Tirana, pavarësisht nga rruga, ia vlen të shkojë në Dibër të Madhe, apo në Prizren, dhe të përfitojë për shkak të çmimit më të ulët të naftës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg49">Pra, ftoj mazhorancën, kryetarin e komisionit, që të ngrenë alarmin për bujqësinë, që ne e përfaqësojmë si komision, sepse bujqësia është në ditën e saj më të keqe. Ju do të jeni dëshmitarë që në verën e këtij viti ne do të jemi thjesht të varur nga importet, sepse qytetarët shqiptarë ose fermerët nuk po e mbjellin tokën dhe janë në prag falimenti.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg50">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u8" ana="#regular" who="#AL_PERS_GazmendBarbullushi">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg58">I nderuar kryetar,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg59">Të nderuar deputetë,</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg60">Për mua është një privilegj i veçantë të jem sot përpara këtij komisioni të nderuar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg61">Fillimisht dua të falënderoj ministrin për Evropën dhe Punët e Jashtme, si dhe Kryeministrin, për besimin që më kanë dhënë, duke më nominuar si kandidat për ambasador në Mbretërinë e Belgjikës, rezident, dhe në Dukatin e Madh të Luksemburgut, jorezident!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg62">Të nderuar deputetë, më lejoni të paraqes përmbledhtas një panoramë të marrëdhënieve me këto dy vende, si dhe idetë e mia për avancimin e tyre të mëtejshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg63">Me Belgjikën kemi marrëdhënie shumë të mira dhe të dyja palët kanë vullnet të plotë në thellimin e mëtejshëm të tyre për të gjitha fushat me interes reciprok.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg64">Një zhvillim i mirëpritur është edhe vendimi i qeverisë belge për të hapur së shpejti një ambasadë në Tiranë, për herë të parë në historinë e marrëdhënieve tona dypalëshe. Ky vendim pason vendimin e qeverisë sonë për rihapjen e ambasadës dypalëshe apo për ndarjen nga misioni pranë Bashkimit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg65">Belgjika është një partner i rëndësishëm për ne, vend anëtar i Bashkimit Evropian, aleat në NATO, me të cilën ndajmë vlera të përbashkëta; është mbështetëse e fortë e integrimit evropian të Shqipërisë, kjo u afirmua edhe gjatë presidencës belge në semestrin e parë të vitit 2024, që i dha prioritet absolut zgjerimit dhe rikonfirmoi angazhimin e unionit ndaj vendeve të rajonit tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg66">Integrimi i rajonit dhe i Shqipërisë konsiderohet nga Belgjika jo thjesht proces zgjerimi, por një kontribut i rëndësishëm për vetë sigurinë e Bashkimit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg67">Parimisht qëndrimi i Belgjikës për integrimin e Shqipërisë i referohet një procesi të mbështetur në meritë dhe reforma. Brukseli pret prej nesh që të demonstrojmë një progres të besueshëm në reforma, në radhë të parë në konsolidimin e institucioneve demokratike dhe shtetin e së drejtës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg68">Gjatë tranzicionit Belgjika ka qenë një mbështetëse e rëndësishme për vendin tonë nëpërmjet ndihmës për zhvillim, ekspertizës teknike dhe projekteve të vazhdueshme, sidomos në reformën në drejtësi, administratën publike, deri te menaxhimi i kufijve. Për këtë mbështetje të çmuar ne i kemi shprehur vazhdimisht mirënjohjen tonë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg69">Belgjika i kushton vëmendje të veçantë zhvillimeve në rajon. Ajo ka qenë ndër vendet e para që e ka njohur Kosovën dhe e ka mbështetur vazhdimisht atë. Ajo, gjithashtu, është mbështetëse e perspektivës euroatlantike e të gjitha vendeve të Ballkanit Perëndimor.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg70">Me Belgjikën kemi një bashkëpunim produktiv në organizmat ndërkombëtare, si vende të njëmendta, kemi shkëmbyer vazhdimisht mbështetje të nismave dhe kandidaturave të njëri-tjetrit. Një bashkëpunim të nivelit të lartë kemi, gjithashtu, edhe në kuadër të NATO-s, por edhe në aspektin dypalësh është konsoliduar partneriteti mes ministrive tona të Mbrojtjes, që u pasqyrua edhe me vizitën zyrtare të ministrit belg të Mbrojtjes në Tiranë në fillim të këtij viti.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg71">Mes autoriteteve tona ligjzbatuese dhe ruajtjes së rendit, ka funksionuar, gjithashtu, një bashkërendim i frytshëm. Ndërveprim me rezultate konkrete kemi pasur mes ministrive tona të drejtësisë dhe së fundi janë shkëmbyer edhe vizita në nivel ministrash.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg72">Shkëmbimet ekonomike mes dy vendeve paraqiten të qëndrueshme, por mbeten nën potencialin e tyre, pa shfrytëzuar kuadrin e favorshëm të raporteve shumë të mira politike që kemi mes nesh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg73">Në Shqipëri operojnë, sipas të dhënave më të fundit, më shumë se 90 biznese belge apo joint ventures dhe stoku i investimeve shkon rreth 40 milionë euro. Shkëmbimet tregtare po ashtu mbeten të limituara për një vend të zhvilluar me shumë oportunitete si Belgjika. Në fund të vitit të kaluar volumi tregtar kapi nivelin e rreth 71 milionë euro dhe kemi bilanc negativ në këto shkëmbime.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg74">Në turizëm numri i vizitorëve belgë është rritur ndjeshëm vitet e fundit. Në fund të vitit 2024 Shqipërinë e kanë vizituar rreth 100 mijë turistë belgë, ndërsa në vitin 2025 është shënuar një rritje me 10% e këtij numri.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg75">Një lajm i mirë, para disa ditësh në Bruksel, me nxitjen dhe mbështetjen e ambasadës (këtu një meritë e madhe i takon edhe zonjës Dautllari), është themeluar Dhoma e Tregtisë dhe e Industrisë Belgjikë-Shqipëri, për herë të parë, e cila do të shërbejë si një urë e vërtetë bashkëpunimi të strukturuar mes bizneseve të vendeve tona si nxitës i aktiviteteve të përbashkëta ekonomike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg76">Mes dy vendeve është ngritur dhe funksionon tashmë një kuadër ligjor solid dypalësh, si dhe janë nënshkruar dhe kanë hyrë në fuqi marrëveshje me rëndësi për institucionalizimin e shkëmbimeve në sektorë të ndryshëm, ndër të tjera: në nxitjen dhe mbrojtjen e investimeve, mënjanimin e taksimit të dyfishtë, bashkëpunimin policor, ripranimin, transportet ajrore, rrugore e të tjerë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg77">Këtu dua të veçoj marrëveshjen për mbrojtjen shoqërore, si një marrëveshje me impakt të rëndësishëm te komuniteti ynë, përmes së cilës garantohen pensionet dhe komponentë të tjerë të mbrojtjes shoqërore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg78">Në Belgjikë kemi një diasporë të konsiderueshme dhe të konsoliduar. Kemi rreth 8 500 shtetas shqiptarë me dokumentacion të rregullt, si dhe shumë të tjerë kanë marrë shtetësinë belge, sipas statistikave zyrtare, janë rreth 16 mijë individë apo shtetas kanë lindur në Shqipëri, pra janë me origjinë shqiptare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg79">Për sa u përket shërbimeve konsullore, në ambasadën e Brukselit ofrohet e gjithë gama e tyre, përfshirë edhe lëshimin e dokumenteve biometrike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg80">Për sa i takon Luksemburgut, edhe me këtë vend kemi marrëdhënie shumë të mira, të cilat janë reflektuar edhe në nivelin e lartë të dialogut politik që kemi me këtë vend. Luksemburgu ka qenë vazhdimisht një avokat i integrimit evropian të Shqipërisë. Kemi vullnet të dyanshëm për të thelluar dhe zgjeruar më tej shkëmbimet dhe marrëdhëniet mes nesh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg81">Ne jemi të interesuar për investimet e munguara nga ky vend, si dhe të rrisim shkëmbimet tregtare. Volumet tregtare vitet e fundit janë luhatur diku te 3 deri në 8 milionë euro.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg82">Në Luksemburg kemi një diasporë më të vogël, por të mirintegruar, si: specialistë në IT-i, inovacion dhe në sistemin bankar. Në këtë vend janë vendosur rreth 1 800 persona, të lindur në Shqipëri, ku 1 100 prej tyre janë me leje qëndrimi. Shtetasit tanë në Luksemburg marrin shërbime konsullore në ambasadën e Brukselit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg83">Tani dua të kaloj te prioritetet e punës sime me këto dy vende, pra me Belgjikën dhe me Luksemburgun.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg84">Në këtë etapë vendimtare të procesit të negociatave me Bashkimin Evropian, ku po hyjmë në fazën e mbylljes së kapitujve, prioritet është ndërveprimi i ngushtë me Belgjikën. Në rrafshin politik do të synohet intensifikimi i dialogut në nivel të lartë, por edhe në nivele të tjera, për të siguruar mbështetjen e duhur dhe të vazhdueshme. Punë e dedikuar do të bëhet jo vetëm me ekzekutivin, por me të njëjtën vëmendje do të punohet edhe me dy dhomat e Parlamentit, duke i dhënë gravitet diplomacisë parlamentare.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg85">Në këtë kontekst, do të mbështes edhe vizitat e ndërsjella të këtij komisioni të nderuar me komisionet homologe belge, në Senat dhe në Dhomën e Përfaqësuesve. Për ta evidentuar, këtu në Kuvend ka një grup miqësie me Belgjikën. Së fundi, Kryetari i Kuvendit dhe ju, zoti kryetar, keni pasur një vizitë zyrtare në Bruksel.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg86">Në funksion të punës do të jetë edhe zgjerimi i kanaleve të komunikimit dhe promovimit të vendit. Përmes një plani apo platforme të dedikuar pune, informative e promovuese, do të synohet intensifikimi i kontakteve me opinionbërës, përfaqësues relevantë të shoqërisë civile, Think tanks, e përfaqësues domethënës nga grupime të tjera shoqërore.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg87">Belgjika është një vend me zhvillim të lartë ekonomik dhe ka profilin e përshtatshëm të një partneri ekonomiko-tregtar për vendin tonë. Diplomacia ekonomike do të jetë prioritet absolut i punës sime, duke shfrytëzuar në maksimum potencialin e lartë ekzistues për rritjen e shkëmbimeve tregtare, thithjen e investimeve belge në Shqipëri, si dhe promovimin e produkteve “Made in Albania”. Në këtë kontekst, themelimi i Dhomës së Tregtisë dhe Industrisë, ashtu siç përmenda edhe më lart, është një ngjarje e mirëpritur.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg88">Ruajtja e identitetit, prezantimi dhe promovimi i kulturës dhe traditës shqiptare do të jenë në fokus të punës sime; do të bashkëpunoj ngushtë me personalitetet tona të kulturës dhe të artit dhe organizmat në diasporë dhe në Belgjikë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg89">Rëndësi të veçantë do t’i kushtoj mësimit të gjuhës shqipe. Në Belgjikë është ngritur një rrjet i mirë mësimdhënie, i cili duhet të ketë vëmendjen dhe mbështetjen e vazhdueshme të ambasadës, përmes saj dhe të gjithë institucioneve përgjegjëse të shtetit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg90">Në Belgjikë ka një ambasadë të Kosovës, me të cilën do të koordinohet dhe të bashkërendohet, sidomos për çështjet e diasporës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg91">E fundit, por kurrsesi për nga rëndësia, prioritet i përhershëm mbetet mbrojtja e shtetasve tanë në vështirësi, gatishmëria për t’u angazhuar në zgjidhjen e halleve e problemeve të tyre, si dhe përmirësimi i vazhdueshëm i shërbimeve konsullore që jep ambasada.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg92">Këto prioritete janë plotësisht të vlefshme edhe për Luksemburgun. Jam i bindur se shtegu për rezultate të mira më është shtruar tashmë nga kolegët paraardhës, të cilët kanë dhënë një kontribut të çmuar. Ambicia dhe detyra ime është të shkoj përtej dhe të synoj nivele të reja bashkëpunimi.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg93">Të nderuar deputetë, ky ishte një prezantim i përmbledhur i marrëdhënieve tona me Belgjikën dhe Luksemburgun, si dhe i prioriteteve të punës sime si kandidat për ambasador.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg94">Ju falënderoj për vëmendjen!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg95">Nëse ky komision i nderuar do ta vlerësojë pozitivisht platformën time dhe më pas, nëse Presidenti do ta konsiderojë dekretimin tim, ju siguroj se do të angazhohem me përkushtim maksimal për të përmbushur me profesionalizëm detyrën e lartë të ambasadorit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg96">Jam në dispozicionin tuaj për pyetje dhe komente.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u9" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg51">Faleminderit, koleg!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg52">Natyrisht, ju dolët nga tema, por kjo është pa dyshim në zgjedhjen tuaj dhe unë nuk kam asnjë koment.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg53">Besoj se ne duhet të japim dakordësinë për miratimin e kësaj marrëveshjeje, e cila ka të bëjë me të gjitha protokollet që qeveria shqiptare, politika shqiptare dhe administrata shqiptare duhet të ndjekin.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg54">Për sa i përket shqetësimit tuaj, unë jam shumë dakord që të kemi këtu ministrin përkatës, i cili duhet të na shpjegojë se çfarë po bën institucioni që ai drejton për të përballuar pasojat e krizës dhe rritjes së çmimeve, që nuk vjen si shkak dhe pasojë e politikës së brendshme shqiptare, por është një krizë globale.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg55">Kështu që, me kërkesën e grupit tuaj përfaqësues, pa dyshim që në komisionin tonë mund të kemi një përfaqësues nga Ministria e Bujqësisë, të cilit mund t’i drejtojmë pyetje dhe të marrim përgjigjet përkatëse dhe shqetësimin që ju ngrini ta adresojmë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg56">Kush është dakord me miratimin e këtij akti? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg57">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg58">Ju faleminderit, zoti zëvendësministër!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg59">Atëherë bëhemi gati për pikën e tretë të rendit të ditës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg60">Mbyllet pika 2 e rendit të ditës Sekretar Përgjegjësja e Shërbimit të Redaktorëve Saimir Hasalla Euzheni Pengili Koordinator i Komisionit Iridion Bahiti</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg61">REPUBLIKA E SHQIPËRISË</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg62">KUVENDI</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg63">Komisioni për Bujqësinë, Ushqimin dhe Zhvillimin Rural</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg64">PROCESVERBAL</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg65">Tiranë, më 8.4.2026, ora 11:00</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg66">Drejton mbledhjen:</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u9" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg97">Faleminderit, zoti Barbullushi!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg98">Faleminderit, zonja Dautllari!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg99">Për mua është kënaqësi personale, por edhe profesionale (pasi kam punuar për një periudhë të konsiderueshme krah jush), të jem përsëri në të njëjtën tryezë për të diskutuar të ardhmen tuaj profesionale, e cila shpresoj dhe jam i bindur që do të jetë po aq e suksesshme sa ajo e shkuara, me angazhimet tuaja shumë pozitive në karrierën tuaj të gjatë diplomatike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg100">Unë i vlerësoj shumë kandidaturat tuaja. E kam vlerësuar gjithmonë bashkëpunimin me ju dhe me shumë kolegë të tjerë të Ministrisë së Jashtme. Po ju përdor ju, meqenëse jeni në tavolinë, për të treguar se kemi një klasë shumë të mirë diplomatësh, njerëz profesionistë, që në momente shumë të rëndësishme të angazhimit të vendit tonë kanë qenë aty jo vetëm për të siguruar praninë, por për të shtyrë përpara një agjendë pozitive.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg101">Zonja Dautllari, më vjen mirë që do të na përfaqësoni në Bashkimin Evropian, si dhe më vjen mirë që kolegu Barbullushi do të vazhdojë punën e mirë që kishte vënë përpara si ambasador i Republikës së Shqipërisë në Mbretërinë e Belgjikës.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg102">Unë mund të flas pafund, por, për efekt të kohës, do ta hap këtë tryezë për pyetje dhe diskutime.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg103">Fjalë e ka zoti Tritan Shehu.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u10" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg67">kryetar i Komisionit</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg68">Rendi i ditës:</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg69">Shqyrtimi i projektligjit “Për ratifikimin e marrëveshjes ndërmjet Këshillit të Ministrave të Republikës së Shqipërisë dhe qeverisë së Republikës Federale të Gjermanisë mbi bashkëpunimin teknik 2024 për projektin “Green Vjosa (Vjosa e gjelbër) – Zhvillim rajonal i gjelbër dhe gjithëpërfshirës në zonën e ujëmbledhësit të Parkut Kombëtar të Vjosës”” (Komision për dhënie mendimi)</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg70">Marrin pjesë:</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg71">Blendi Klosi, Fadil Nasufi, Xhelal Mziu, Saimir Hasalla, Ornaldo Rakipi, Agron Gaxho, Tërmet Peçi, Genti Lakollari, Bledjon Nallbati, Ramadan Likaj, Flamur Hoxha, Artan Luku, Ana Nako dhe Kiduina Zaka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg72">Mungon: Shkurt Lasku.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg73">Të ftuar:</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u10" ana="#regular" who="#AL_PERS_TritanShehu">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg104">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg105">Falënderoj të dy diplomatët!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg106">Pa dyshim, pozicionet ku do të shkoni janë shumë të rëndësishme, si në Belgjikë, ashtu dhe pranë Komisionit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg107">Belgjika është një vend i rëndësishëm për ne, sidomos në marrëdhëniet dypalëshe, por edhe në influencën që ka në drejtim të rrugës sonë drejt integrimit evropian. Është një vend, i cili ka forcë në vendimmarrje, sepse në Bruksel bëhen politika të mëdha, në të gjitha nivelet. Ndaj, përfaqësimi ynë në Bruksel dhe kjo lidhje duhet parë në këto dy drejtime.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg108">Është pozitive që ndahen ambasadat, por nuk duhet të ngelin në elementin formal, sepse shpeshherë shikoj që biem në formalizma, që lidhen me këndvështrimet, me qëndrimet dhe me veprimet e kësaj qeverie, e cila kërkon të krijojë fasada, duke fshehur realitetin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg109">Prandaj këtu dua të ndalem pak, sepse kjo gjë e vë në pozitë të vështirë trupën diplomatike shqiptare, ambasadorët tanë ku janë. Po u kërkohet të kthehen në zëdhënës të propagandës qeverisëse dhe të zhvishen nga personaliteti i një diplomati, ose pastaj denigrohen dhe e pësojnë, ashtu siç nuk duhet ta pësojnë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg110">Pra, ky është një moment shumë i vështirë me të gjitha ambasadat në botë të regjimeve. Kur regjimet kërkojnë të përdorin ambasadat, mendojnë se ambasadorët janë patronazhistë, por nuk duhet të jetë ashtu. Ambasadorët janë njerëz shumë të rëndësishëm, kanë një personalitet të madh dhe nuk duhet të bien pre e propagandës së këtij regjimi, të kësaj qeverie, e cila është jashtë realiteteve tona dhe jashtë marrëdhënieve tona me institucionet dhe me vendet ku ju do të shkoni dhe do të bashkëpunoni. Duhet të them këtë gjë: në pamje të parë duket sikur propaganda momentale jep njëfarë imazhi, por nuk është e vërtetë, është një bojë që zbardhet shumë shpejt dhe gjërat dalin. Prandaj, mendoj se trupi diplomatik duhet të jetë i tillë që të ruajë soliditetin e tij, të luajë qartësisht pozicionin e tij dhe të jetë i transparent dhe i qartë në bashkëpunim me vendet apo me institucionet ku ai shkon, siç është rasti i Komisionit Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg111">Ne jemi në një moment të rëndësishëm të integrimit tonë evropian. Të gjithë aspirojmë që Shqipëria të jetë sa më shpejt anëtare e Bashkimit Evropian. Është një mesazh që ju duhet ta çoni, por a është ky mesazhi real që Shqipëria dhe kjo qeveri po jep në këto momente?! Unë them që jo. Sado që ju të përpiqeni ta ilustroni këtë mesazh, boja del shpejt, siç po ndodh tashmë me rrugën tonë të integrimit, e cila ka hyrë në një rreth, në një spirale të vështirë, si pasojë e problemeve të mëdha që janë këtu në Shqipëri, e qëndrimeve absurde që merr Kryeministri shqiptar, të deklaratave krejtësisht jashtë kontekstit dhe ndihmës evropiane, integrimit evropian, sa të bën të mendosh që këtu ka një kontradiktë të madhe midis propagandës dhe realitetit, që jo vetëm që dëmton dhe pengon integrimin, por, realisht, shtron pyetjen, por shtron edhe përgjigjen se ky regjim nuk e do integrimin evropian, por përpiqet ta pengojë atë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg112">Ju do të ndodheni përballë vështirësive të tilla, jam i bindur, që lidhen qoftë me Belgjikën si vend, qoftë me Komisionin Evropian, që lidhen me të vërtetën e Shqipërisë për nivelin e korrupsionit, mosdënimin e veprave korruptive. Kemi rastin e fundit të zëvendëskryeministres, për të cilin do të përgjigjeni. Dhe ky është një problem i madh.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg113">Kemi të bëjmë me krimin, me trafiqet që janë në Shqipëri. Belgjika është shumë sensibël për këtë gjë dhe ka dhënë sinjale që është sensibël si vend ndaj krimit shqiptar. Por problemi është se krimi në Shqipëri ka kapur edhe institucionet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg114">Si do të përgjigjeni ju për këto të vërteta të mëdha? Si do t’i sillni ju mesazhet e Brukselit apo të qeverive në Shqipëri, qoftë edhe në komisionin tonë parlamentar? Unë shikoj që ka një mungesë të transmetimit të mesazheve të vërteta kritike ndaj ngjarjeve dhe zhvillimeve shqiptare, tragjike dhe të dhimbshme, do të thosha. A do të jeni në gjendje t’i transmetoni këtu këto mesazhe reale? Jam i bindur që do t’ju vënë censurë, sepse disa regjime vendosin censurë, dhe kjo është e vërteta. Pra, kjo është çështja.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg115">Si do ta argumentoni dhe do ta interpretoni ju atje artikullin “Rama-Vuçiç” në gazetën gjermane, që bie ndesh me politikat evropiane, me interesat kombëtarë shqiptarë dhe të rajonit, jo vetëm shqiptare, por edhe të Kosovës, që deformon krejtësisht qëndrimin tonë dhe të rajonit ndaj Bashkimit Evropian, ndaj politikave dhe standardeve që kanë Bashkimi Evropian dhe Komisioni Evropian ndaj nesh? Si do ta argumentoni?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg116">Ky është një problem i madh, i cili krijon në këtë mënyrë një handikap të madh për trupin tonë diplomatik, sepse do të detyrohet ose të marrë pozicione të qarta, dhe në këtë rast do të ktheheni në vend, ose do të kërkoni të kamufloni të vërtetën. Është në ndërgjegjen tuaj, në nderin tuaj, të zgjidhni atë rrugë që duhet të ndjekë një diplomat i vërtetë, solid karriere. Kjo është shumë e rëndësishme, sepse momentet që po kalojmë në vendin tonë, janë të tilla.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg117">Diplomatët dhe ambasadorët nuk janë patronazhistë. Ne kemi kaluar këtu në komisionin tonë edhe patronazhistë, me dhimbje. Jo se i kalojmë ne, se ne as miratojmë gjë, as i votojmë gjë, as jemi ne që vendosim, por ama diplomati ka një staturë, ka një personalitet që duhet ta mbajë edhe kur vihet përballë jo të vërtetave qeverisëse dhe kur i kërkohet të deformojë realitetin.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg118">Prandaj, kërkoj nga ju të keni soliditetin dhe integritetin diplomatik. Mos bini pre e propagandës dhe e fasadave, sepse boja fshihet shpejt, duket në momentin e parë që ka një shkëlqim, por pastaj ikën, del e vërteta në shesh dhe ngelet keq Shqipëria, pa dyshim shumë keq, por ngelen keq edhe personat që bëhen zëdhënës të propagandave.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg119">Unë këto kisha. Me shumë dashamirësi jua them këto gjëra.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg120">Ju falënderoj!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg121">Gjithë të mirat!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u11" ana="#regular" who="#AL_PERS_GentiGazheli">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg74">zëvendësministër i Mjedisit</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u11" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg122">Zoti Haxhinasto.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u12" ana="#guest" who="#AL_PERS_ArtenidaDuraku">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg75">përfaqësuese e Drejtorisë së Integrimit dhe Projekteve në Ministrinë e Mjedisit</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u12" ana="#regular" who="#AL_PERS_EdmondHaxhinasto">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg123">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg124">Faleminderit, zonja zëvendësministre!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg125">Kandidatë për ambasadorë, Dautllari dhe Barbullushi, Unë i mbështes të dyja kandidaturat me kënaqësi. Kam njohje personale me ta dhe i njoh aftësitë e tyre profesionale, mbi të gjitha, njoh edhe integritetin e tyre si profesionistë të vërtetë. Në fakt, këto dy kandidatura janë edhe shembulli që Ministria e Punëve të Jashtme ka kapacitete shumë cilësore, të nivelit më të lartë, që na përfaqësojnë denjësisht edhe si ambasadorë, ndryshe nga çfarë u tha pak kohë më parë nga Kryeministri, ku madje edhe propozonte të fshiheshin të gjithë dhe të viheshin të rinj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg126">Prandaj dua të them se ky është realiteti i diplomacisë sonë. Po të shikoni CV-të e tyre, ata janë jo vetëm profesionistë, por edhe njerëz që kanë sakrifikuar, sepse të jesh ambasador, të jesh i ngarkuar me punë, të jesh nëpër ambasadat e Republikës së Shqipërisë, është një nder, sigurisht, por është edhe një sakrificë për individët, larg familjeve, një peripeci për familjet. Kështu që, ju mirëkuptoj dhe vlerësoj jashtëzakonisht edhe aspektin njerëzor, edhe sakrificat që ka puna juaj. Ju jeni, gjithashtu, edhe një shembull se ambasadori duhet të vijë si një zhvillim normal i karrierës, që e akumulon ndër vite, që kualifikohet ndër vite, që përfiton eksperiencën e jashtëzakonshme. Ky duhet të jetë shembulli, zoti kryetar, edhe për emërime ambasadorësh në të gjitha vendet, pra të kërkojmë midis diplomatëve tanë, midis njerëzve që kanë eksperiencë të vyer në shërbimin diplomatik.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg127">Kështu që, ju uroj punë të mbarë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg128">Postet tuaja janë jashtëzakonisht të rëndësishme, qoftë ai i BE-së, qoftë ai i dypalëshes në Belgjikë dhe në Luksemburg; janë të rëndësishme, sepse pa diskutim që Shqipëria është një vend, që e ka zgjedhur integrimin në Evropë si prioritetin mbarëkombëtar, por kjo vjen edhe me një përgjegjësi të madhe. Edhe Belgjika, kryeqyteti i Evropës, është një nga vendet kyçe, ku bëhet edhe politika dypalëshe, por edhe politika e Bashkimit Evropian. Është e domosdoshme t’i qëndroni integritetit tuaj, t’u qëndroni vlerave që keni si diplomatë dhe si njerëz dhe realiteti, ndjeshmëria që ka Bashkimi Evropian, vendet anëtare, për Shqipërinë të transmetohen këtu, që politikëbërja në Shqipëri të mos humbasë sensin e realitetit për sa u takon detyrave që duhen bërë dhe mënyrës se si integrohet një vend në Bashkimin Evropian. Pasi, fatkeqësisht, shpeshherë ka humbje të sensit të realitetit dhe humbje të kuptimit se si shkohet në Bashkimin Evropian, duke propozuar kapërcime apo duke besuar shumë te protagonizmi politik apo diplomatik, që, në fakt, nuk ka funksionuar asnjëherë me Bashkimin Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg129">Kështu që, si përfundim, ju uroj shumë sukses, sepse suksesi juaj është suksesi juaj personal, por është edhe sukses i vendit, i Shqipërisë! Mbështetjen time e keni të plotë.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u13" ana="#regular" who="#AL_PERS_AthanasKaraja">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg76">përfaqësues i Drejtorisë së Përgjithshme Rregullatore dhe Përputhshmërisë në Ministrinë e Mjedisit</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u13" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg130">Faleminderit, zoti Haxhinasto!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg131">Zonja Koçeku, më pas zonja Spahiu.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u14" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg77">Atëherë, të nderuar kolegë, vazhdojmë me pikën e tretë të rendit të ditës: projektligjin “Për ratifikimin e marrëveshjes ndërmjet Këshillit të Ministrave të Republikës së Shqipërisë dhe qeverisë së Republikës Federale të Gjermanisë mbi bashkëpunimin teknik 2024, për projektin “Green Vjosa (Vjosa e gjelbër) – Zhvillim rajonal i gjelbër dhe gjithëpërfshirës në zonën e ujëmbledhësit të Parkut Kombëtar të Vjosës””.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg78">Shumë faleminderit përfaqësuesve të ministrisë, zotit Genti Gazheli, zëvendësministër, zotit Athanas Karaja... Apo nuk është prezent? Ka ardhur? Kemi edhe zonjushën apo zonjën...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg79">Artenida Duraku, drejtore e Integrimit dhe Projekteve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg80">Atëherë, kalojmë në diskutimin e projektaktit. Kolegu Genti Lakollari do të jetë relatori në emër të komisionit tonë, që këtë projektligj e shqyrton në cilësinë e komisionit për dhënie mendimi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg81">Fjala për ju, zoti zëvendësministër.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u14" ana="#regular" who="#AL_PERS_MarjanaKoçeku">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg132">Faleminderit, kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg133">U uroj suksese të dy ambasadorëve në përfaqësimin e Shqipërisë! Jam e bindur që do të kemi një përfaqësim shumë dinjitoz, duke pasur parasysh edhe karrierën tuaj të gjatë në sferën diplomatike.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg134">Kam dy pyetje për zotin Barbullushi. Pyetja e parë është që në diasporën e Shqipërisë në Mbretërinë e Belgjikës kemi një rini shqiptare shumë të talentuar, a e konsideroni përfshirjen e rinisë shqiptare gjatë punës suaj si ambasador i Shqipërisë në Mbretërinë e Belgjikës?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg135">Ndërsa pyetja tjetër është: çfarë strategjie apo instrumentesh keni menduar për të tërhequr sa më shumë turistë dhe vizitorë belgë në vendin tonë?</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg136">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u15" ana="#regular" who="#AL_PERS_GentiGazheli">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg82">Përshëndetje, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg83">Mirëdita të gjithëve, të nderuar deputetë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg84">Ashtu siç e lexuat edhe ju, projektligji “Për ratifikimin e marrëveshjes ndërmjet Këshillit të Ministrave të Republikës së Shqipërisë dhe qeverisë së Republikës Federale të Gjermanisë, mbi bashkëpunimin teknik 2024, për projektin “Green Vjosa (Vjosa e gjelbër)”” do të zbatohet nga miratimi i kësaj marrëveshjeje, përqendrohet në ruajtjen dhe promovimin e biodiversitetit unik të rajonit, si gur themeli për turizmin e qëndrueshëm dhe zhvillimin ekonomik lokal në Parkun Kombëtar të Vjosës dhe në rezervat e planifikuara të UNESCO-s për njeriun dhe biosferën.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg85">Në këtë mënyrë, për të ndërgjegjësuar, duke mbështetur iniciativat e bazuara në komunitet dhe duke forcuar kapacitetet e aktorëve kombëtarë dhe rajonalë, ky projekt siguron një ekuilibër midis mbrojtjes së mjedisit dhe rritjes ekonomike. Kjo qasje e integruar fuqizon komunitetet dhe palët e interesuara për ruajtjen e ekosistemit të Vjosës duke nxitur njëkohësisht qëndrueshmëri afatgjatë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg86">Unë do të përmend disa nga efektet e pritshme nga miratimi i kësaj marrëveshjeje.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg87">Për sa i përket efektit institucional, sigurisht, zbatimi i projektit do të sjellë forcimin e kapaciteteve institucionale, publike dhe lokale. Zbatimi i planit të menaxhimit dhe përfshirja e GIZ-it, e këtij institucioni tejet të rëndësishëm ndërkombëtar, me një reputacion të padiskutueshëm gjerman, në ndërveprim të përditshëm me parkun kombëtar dhe bashkitë, pritet të sjellë profesionalizëm më të madh, koordinim më efikas dhe krijimin e një modeli funksional të menaxhimit të integruar të natyrës, që mund të riprodhohet në zonat e tjera të Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg88">Për sa u përket efekteve mjedisore, janë të padiskutueshme. Projekti “Vjosa e Gjelbër” do të sigurojë një mbrojtje më efektive të biodiversitetit dhe ekosistemeve natyrore, nëpërmjet reduktimit të presionit nga aktivitetet e pakontrolluara, përmes menaxhimit të vizitorëve, edukimit mjedisor të komuniteteve, zhvillimin e turizmit të qëndrueshëm, që nuk dëmton burimet natyrore, por i përdor ato në mënyrë të matur.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg89">Patjetër, ka edhe efekte ekonomiko-sociale. Nëpërmjet zbatimit të këtij projekti parashikohet rritja e të ardhurave lokale nëpërmjet turizmit dhe prodhimeve artizanale, krijimi i një vlere të shtuar për produktet lokale, çka do të ndikojë në rritjen e qëndrimit mesatar të vizitorëve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg90">Do të ketë efekte kulturore, gjithashtu, si rritja e ndërgjegjësimit mjedisor, siç e përmenda edhe më parë, dhe edukimi qytetar nëpërmjet përfshirjes së shkollave, të komuniteteve në aktivitete edukimi, duke ndihmuar në ndërtimin e një kulture të ruajtjes së natyrës dhe aktivizimit të të rinjve si ambasadorë lokalë të mjedisit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg91">Bëhet fjalë për një grant prej 3 milionë eurosh që qeveria gjermane ia akordon qeverisë shqiptare për projektin “Vjosa e Gjelbër”.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg92">Projektligji nuk përafron asnjë akt specifik lidhur me Acquis Communautaire.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg93">Organet që ngarkohen për zbatimin e këtij projektakti janë Ministria e Mjedisit dhe shoqëria gjermane e bashkëpunimit ndërkombëtar (GTZ).</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg94">Projektligji është hartuar nga Ministria e Mjedisit, është përcjellë për mendim dhe ka marrë miratimin nga ministritë e linjës, Ministria e Drejtësisë dhe ajo për Evropën dhe Punët e Jashtme.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u15" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg137">Faleminderit!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg138">Zonja Spahiu, pastaj bëjmë një përmbledhje të të gjitha pyetjeve.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u16" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg95">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg96">Fjalën e ka zoti Lakollari.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u16" ana="#regular" who="#AL_PERS_KlodianaSpahiu">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg139">Respekt maksimal!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg140">Sot është ndoshta një ditë shumë e rëndësishme, sepse të dyja pozicionet tuaja janë realisht të rëndësishme për vendin dhe ajo çfarë ju përfaqësoni, ashtu siç u përmend edhe nga kolegu Haxhinasto, mbi të gjitha, reflekton përkushtimin dhe profesionalizmin që ju e keni ndërtuar ndër vite me punën tuaj.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg141">Do të thosha se zoti Barbullushi ka qenë shpeshherë këtu në komision, nisur edhe nga eksperienca në Komisionin e Jashtëm në legjislaturat e kaluara, dhe ka treguar gjithmonë profesionalizëm shumë të lartë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg142">Besoj se detyra juaj e re tashmë në këtë ambasadë të re, do të jetë pa dyshim një mundësi shumë e mirë për të treguar vlerat dhe eksperiencën e shumë vjetëve në ambasada të tjera.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg143">Ju përmendët në fjalën tuaj se një ndër objektivat tuaj do të jetë edhe mësimi i gjuhës shqipe ose nxitja e programeve për mësimin e gjuhës shqipe. Tashmë po punohet intensivisht dhe kemi një eksperiencë të mirë të viteve të fundit, ku po mbështetet mësimi i gjuhës shqipe pothuajse në të gjithë diasporën. Do të dëshiroja që ky prioritet të jetë vërtet ndër detyrat tuaja të rëndësishme, sepse ajo që kam vënë re, të paktën në vitet e fundit, është që, duke insistuar pak, edhe me përpjekjen e qeverisë shqiptare, të Ministrisë së Arsimit me një program më dinjitoz, me një program tashmë të unifikuar për mësimin e gjuhës shqipe, ne do të mundemi ta trashëgojmë në brezat e ardhshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg144">Ndërsa për ambasadoren Dautllari, do të thosha që ndoshta politika nganjëherë edhe na i ngatërron pak gjërat. Nuk ishin fjalë as për ju, as për zotin Barbullushi, sepse ju në të gjitha pozicionet që keni pasur, keni treguar jo vetëm profesionalizëm, por edhe këmbënguljen për t’i çuar gjërat përpara. Ka qenë shumë i rëndësishëm misioni juaj si zëvendëspërfaqësuese e përhershme e Republikës së Shqipërisë në Organizatën e Kombeve të Bashkuara, sepse përkoi edhe me mandatin e Shqipërisë në Këshillin e Sigurimit. Pa dyshim që aty ka qenë një përpjekje maksimale dhe besoj se duhet të ketë qenë një nga sfidat tuaja më të rëndësishme dhe më të bukura.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg145">Dua të bëj një paralelizëm me detyrën e re, që ju do të merrni, sepse e merrni në një moment shumë të rëndësishëm për Shqipërinë, për të gjithë vendin dhe, mbi të gjitha, besoj se do të jeni totalisht e angazhuar, jo politikisht, por si ambasadore që brenda afatit që ne mendojmë si parlamentarë, që do të jetë i realizuar, ta bëjmë të mundur anëtarësimin e Shqipërisë në Bashkimin Evropian. E di që është një nga sfidat më të vështira, por besoj se ju do të jeni realiste dhe e drejtpërdrejtë edhe në raportimet që do të bëni kudo, por, mbi të gjitha, edhe në marrëdhëniet me Parlamentin e Shqipërisë.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg146">Ju uroj punë të mbarë, pasi të filloni dhe do të keni mbështetje maksimale! Besoj se edhe ne do të kemi mbështetjen maksimale për ta marrë informacionin ashtu siç është, real.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg147">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u17" ana="#regular" who="#AL_PERS_GentiLakollari">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg97">Faleminderit, zoti kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg98">Do të jem konciz, pasi edhe zëvendësministri ishte shterues.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg99">Ky projektligj ka për qëllim miratimin e marrëveshjes për zbatimin e projektit “Vjosa e Gjelbër”, zhvillimi rajonal i gjelbër dhe gjithëpërfshirës në zonën e ujëmbledhësit të Parkut Kombëtar të Vjosës””, në kuadër të bashkëpunimit teknik ndërmjet Republikës së Shqipërisë dhe Republikës Federale të Gjermanisë, bazuar në marrëveshjen bazë të datës 21.10.1988.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg100">Nëpërmjet kësaj nisme synohet krijimi i një kuadri të qëndrueshëm bashkëpunimi për mbështetjen e zhvillimit të integruar mjedisor, ekonomik dhe social të zonës së Vjosës, në përputhje me prioritetet kombëtare dhe angazhimet ndërkombëtare në fushën e zhvillimit të qëndrueshëm dhe mbrojtjes së biodiversitetit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg101">Në këtë kuadër, pala gjermane angazhohet të vërë në dispozicion mbështetje teknike financiare në një vlerë prej 3 milionë eurosh, ashtu siç e tha edhe zëvendësministri, përmes ofrimit të ekspertizës, personelit dhe mjeteve të nevojshme për zbatimin e projektit, i cili do të realizohet nga GIZ-i. Marrëveshja parashikon, gjithashtu, mundësinë e zgjerimit të financimit përmes shtesave të mëtejshme dhe bashkëfinancimeve nga donatorë të tjerë, duke garantuar fleksibilitet dhe vazhdimësi në ndërhyrjet e planifikuara.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg102">Në aspektin institucional, projektligji synon të kontribuojë në forcimin e kapaciteteve të administratës publike, veçanërisht në nivel vendor, për menaxhimin efektiv të zonave të mbrojtura, përmes zbatimit të planit të menaxhimit dhe bashkëpunimit të drejtpërdrejtë me strukturat përgjegjëse.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg103">Pritet të rritet profesionalizmi institucional, përmirësimi i koordinimit ndërinstitucional dhe konsolidimi i një modeli të integruar të menaxhimit të natyrës, i zbatueshëm edhe në zonat e tjera të vendit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg104">Nga pikëpamja mjedisore, projektligji synon të garantojë mbrojtjen dhe ruajtjen afatgjatë të biodiversitetit dhe ekosistemeve të Vjosës përmes masave konkrete që lidhen me menaxhimin e qëndrueshëm të vizitorëve, edukimin mjedisor dhe reduktimin e presioneve nga aktivitetet e pakontrolluara. Këto ndërhyrje janë në përputhje me standardet ndërkombëtare për ruajtjen e natyrës dhe me objektivat e politikave klimatike dhe mjedisore.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg105">Në aspektin socio-ekonomik, projektligji synon të nxisë zhvillimin e qëndrueshëm të ekonomisë lokale duke krijuar mundësi të reja për punësim dhe duke rritur të ardhurat përmes turizmit të qëndrueshëm dhe valorizimit të produkteve vendase. Vëmendje të veçantë u kushtohet grave dhe të rinjve në aktivitetet ekonomike, si dhe diversifikimit të të ardhurave në zonat rurale.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg106">Në dimensionin kulturor dhe social, projektligji synon të forcojë ndërgjegjësimin publik dhe edukimin mjedisor përmes përfshirjes së komuniteteve dhe institucioneve arsimore në aktivitete sensibilizuese dhe edukative. Njëkohësisht, projektligji kontribuon në promovimin e trashëgimisë kulturore dhe kulinarisë së zonës, duke e pozicionuar Vjosën si një destinacion të veçantë të ndërthurur me vlera natyrore dhe identitet lokal.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg107">Për sa u përket efekteve financiare, referuar relacionit shoqërues, përmes marrëveshjes për projektin “Vjosa e Gjelbër”, qeveria gjermane akordon një shumë prej 3 milionë eurosh.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg108">Për sa i përket konsultimit publik, projektligji nuk i nënshtrohet konsultimit publik, pasi lidhet me marrëveshje ndërkombëtare dhe marrëveshje dypalëshe, të cilat nuk përfshihen në fushën e zbatimit të legjislacionit në fuqi për njoftimin dhe konsultimin publik.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg109">Ka disa objektiva të qëndrueshme. Projektligji në relacionin e tij paraqet përmbushjen e detyrimeve që rrjedhin nga Agjenda e Zhvillimit të Qëndrueshëm të Kombeve të Bashkuara, sikurse është përcaktuar në nenin 68, pika 2, të Rregullores së Kuvendit të Republikës së Shqipërisë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg110">Ftoj kolegët ta miratojnë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg111">Faleminderit!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u17" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg148">Faleminderit, zonja Spahiu!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg149">Nëse kolegët nuk kanë pyetje, do t’ua jap fjalën edhe një herë kandidatëve për krerë të misioneve diplomatike për t’iu përgjigjur pyetjeve apo për ndonjë koment të përgjithshëm.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg150">Zoti Barbullushi, se për ju kishte pyetje direkte.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u18" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg112">Faleminderit, koleg!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg113">Hapim diskutimet dhe pyetjet nga kolegët.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg114">Kush e do fjalën? Kiduina, deshët fjalën? Ka ndonjë merak?</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg115">Atëherë, fjalën e kanë zoti Mziu dhe zoti Hasalla.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u18" ana="#regular" who="#AL_PERS_GazmendBarbullushi">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg151">Faleminderit, zoti kryetar!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg152">Po e nis nga pyetjet e zonjës Koçeku: a konsideroni angazhimin e rinisë? I llogaris ata, sepse janë ambasadorët më të mirë tanët, në shumicë. Janë studentë atje, kanë shoqatën e tyre, ku do të mbështetem aktivisht. Është edhe gjenerata njëfarë mënyre që përgatiten të na përfaqësojnë nesër, ndoshta edhe në Komisionin Evropian. Janë atje dhe studiojnë atje, kështu që i llogaris ata dhe i kam shumë të rëndësishëm. Konkretisht, bashkë me kolegen Dautllari, që deri tani i mbulon këto punë atje, do të bëjmë edhe një ide konkrete se si ta aksesojmë pikërisht rininë dhe si ta angazhojmë. Domethënë, jo i konsideroj, por i llogaris ata.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg153">Për sa i përket turizmit, kanë qenë 110 mijë turistë deri në fund të 2025-ës. Duket që Shqipëria mbetet destinacion turistik interesant për belgët edhe për këtë vit. Unë do të vazhdoj të punoj natyrisht, sepse është një nga shtyllat, një nga sektorët më interesantë për momentin që duhet mbështetur dhe duhet të punohet shumë. Do të punoj me TUI-n, me Brussels Online, por, natyrisht, do të kemi sa më shumë aktivitete bashkëpunimi ndërmjet operatorëve tanë dhe operatorëve belgë dhe institucioneve, le të themi, Agjencisë Kombëtare për Turizmin me homologët belgë. Turizmi është një nga sektorët më të rëndësishëm, është pjesë shumë e rëndësishme e asaj, që unë e quajta diplomaci ekonomike. Kështu që, do të vazhdohet me intensitet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg154">Mësimdhënien e kisha vënë si prioritet të punës sime dhe ajo do të vazhdojë. Ka një rrjet shumë të mirë të shkollave shqipe në Belgjikë, kështu që asgjë s’do të mungojë në punën time, në angazhimin tim për mbështetjen e këtij rrjeti, i cili do të dojë mbështetje të vazhdueshme. Kështu që, edhe kjo do të jetë në prioritetet e punës sime.</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u19" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg116">Duke përfituar nga prezenca e zëvendësministrit në paraqitjen e këtij projektligji, që ka të bëjë me një marrëveshje me GTZ-në në lidhje me Vjosën apo parkun e Vjosës, do të desha ta pyes: përse është marrë një kredi rreth 75 milionë euro për Vjosën për ta kthyer në park kombëtar dhe rreth 15 milionë euro prej saj është më shumë konsulencë, madje për të mësuar të gjithë nxënësit e shkollave përreth lumit Vjosa se nuk duhet të bëhet pis Vjosa, për të mos hedhur mbeturina...?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg117">Sa fond ose nga kjo hua, sa është disbursuar deri tani, sa prej saj ka shkuar për konsulencë dhe sa ka shkuar në aspektin e krijimit të infrastrukturës së kësaj kredie?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg118">Së dyti, përsëri në lidhje me marrëveshjen ose bashkëpunimin që ju keni me Gjermaninë dhe GIZ-in apo KfW-në, cila është shuma që përfitohet?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg119">E fundit, a ka ndonjë lumë tjetër në Shqipëri që do ta ketë fatin e përfitimit kaq miliona euro? Sepse kur dëgjoj, thuhet se Vjosa është lumi më i egër i Evropës...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg120">Por unë të them një gjë: është si puna e asaj që tha: më i larti në Evropë, në botë, dhe i dyti në Shqipëri. Unë di se lumi Drin është më i rrëmbyeshëm, më i egër. Pra, Vjosa qenka e para në Evropë, por e dyta në Shqipëri.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg121">Ndaj, edhe një herë, dua një koment tuajin në lidhje me këto tri pyetje që bëra.</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u19" ana="#guest" who="#AL_PERS_AlbanaDautllari">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg155">Faleminderit edhe njëherë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg156">Faleminderit për mbështetjen! Dua t’ju siguroj që gjatë punës sime do të punoj vetëm për interesin kombëtar dhe do të kem angazhimin maksimal, siç e kanë pasur në këta 25 vjet. Prandaj dua të kem edhe mbështetjen tuaj, të cilën e ofruat.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg157">Faleminderit edhe njëherë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg158">Uroj të shihemi së shpejti, duke pasur parasysh bashkëpunimin që do të kemi edhe në kuadër të integrimit.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg159">Faleminderit!</seg>
         </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u20" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg122">Po, fjala për përfaqësuesit e ministrisë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg123">Patjetër, zoti Gaxho, por të mbarojë përfaqësuesja e ministrisë fillimisht.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u21" ana="#guest" who="#AL_PERS_ArtenidaDuraku">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg124">Duke ju falënderuar për pyetjet, në lidhje me projektin e Bankës Botërore që ju përmendët, projekti është miratuar, është ratifikuar dhe ka kaluar në të gjitha komisionet parlamentare, duke përfshirë edhe Komisionin e Bujqësisë, vitin e kaluar nga Ministria e Mjedisit, por fokusi nuk është i ngjashëm me projektin e Vjosës. Patjetër, ministria kujdeset që çdo projekt që sjell në tryezë dhe implementon, të ketë një koordinim shumë të mirë mes donatorëve dhe mes institucioneve të ndryshme, duke siguruar shmangien e investimeve apo replikimin e tyre të ngjashëm, çka do të thotë se projekti i Vjosës, që ne e kemi sot për votim, në fokus kryesor ka zhvillimin e kapitalit njerëzor (human, le të themi) duke marrë edhe plane më të mira menaxhimi, patjetër, edhe me fokus edukimin.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg125">Ne mendojmë se ndryshimi i sjelljes njerëzore, patjetër, është një element shumë i rëndësishëm për të reduktuar plastikën dhe për të mos gjeneruar mbetje.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg126">Projekti i sotëm është totalisht ndryshe, është grant dhe 3 milionë euro, çka do të thotë se është dakordësuar në vitin 2022 në protokollin e bisedimeve qeveritare mes të dyja palëve dhe detyrimet e shtetit shqiptar janë zero, sepse projekti është në formatin e grantit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg127">Patjetër, me Bankën Botërore, që unë e përmenda, ne kemi miratuar kredinë dhe fokus kryesor janë investime, ku një pjesë e tyre është për AKUKU-n (Agjencinë e Ujësjellës-Kanalizimeve) në varësi të Ministrisë së Infrastrukturës, ndërsa pjesa tjetër i është dedikuar Ministrisë së Mjedisit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg128">Projekti i Bankës Botërore ka në fokus menaxhimin e mbetjeve shtëpiake, patjetër, ndër to mund të ketë edhe fushat tona ndërgjegjësuese, por po flasim për dy elemente të ndryshme, ku njëri ka në fokus investimet në rrjetin e kanalizimeve nga Banka Botërore, ndërkohë që projekti i Vjosës së Gjelbër ka në fokus elemente tejet të rëndësishme, siç është forcimi i kapaciteteve të Parkut Kombëtar të Vjosës, duke qenë se është edhe lumi i fundit në Evropë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg129">Ka një element shumë të rëndësishëm për krijimin e një modeli menaxhimi për të gjeneruar më shumë të ardhura në aspektin e turizmit, kjo duke ecur krah për krah, le të themi, me menaxhimin e qëndrueshëm, ruajtjen dhe promovimin e mjedisit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg130">Faleminderit!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u22" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg131">Unë, në fakt, iu drejtova ministrit, nuk e di nëse jeni i azhurnuar ose jo, por edhe folësja...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u23" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg132">Debati është i përbashkët.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u24" ana="#regular" who="#AL_PERS_XhelalMziu">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg133">Dakord.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg134">Është me delegim.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg135">Në fakt, pavarësisht se iu drejtova, kujtova se do të ishte e vëmendshme për pyetjet që bëra. Më tregoi se ka kaluar para një viti. Unë kam qenë në komision para një viti, kur ka kaluar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg136">Ndoshta ju nuk keni qenë fare në punë ose mund të keni qenë...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg137">Merre pak më...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg138">Vetëm tregohu e vëmendshme ndaj asaj çfarë pyes unë.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg139">Mos e lodh gishtin kot, se e kam radhën unë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg140">Pra, unë bëra një pyetje që ka lidhje me ministrinë e linjës, dhe mirë që na jepet rasti, lidhur me 75 milionë eurot që do të jepen hua nga Banka Botërore. Dhe unë po pyes zëvendësministrin, por, nëse ai nuk dëshiron të përgjigjet, mund të përgjigjeni edhe ju: sa është disbursuar deri më sot nga kjo vlerë 75 milionë euro?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg141">Së dyti, ju, përveç 75 milionë eurove, që investohet në një lumë, që mua më duket joeficient, por nuk po merrem shumë me atë pjesë, shtroj pyetjen: ky 3 milionë euro, që ju kërkoni po prapë, është jashtë asaj huaje 75-milioneuroshe? Të mos harrojmë, madje, se ne këtë vit aq shumë paguajmë saqë duhet të marrim hua të tjera për të paguar interesat dhe principalin e borxhit që kemi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg142">Ama, gjatë fjalës suaj kuptuam përsëri se ky 3 milionë euro do të jetë për ndërgjegjësimin e banorëve përreth lumit Vjosa që të mos hedhin qese plastike. Dhe unë po pyes: vetëm banorët përreth Vjosës kanë nevojë për ndërgjegjësim për të marrë 75 milionë euro nga Banka Botërore dhe 3 milionë euro për t’i marrë tani nga bashkëpunimi me qeverinë gjermane përmes GIZ-it e KfW-së, se i përdorin të dyja emrat?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg143">Po marr Lanën, që është në mes të kryeqytetit, që ka më shumë sesa 1 milion banorë: ju ftoj që të vazhdoni nga Lana deri në rrëzë të Dajtit, mes për mes Tiranës, për të dalë deri tek aeroporti, për të parë se është lumi më i ndotur!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg144">Ndaj të dërgosh 78 milionë euro vetëm për Vjosën... Madje, çudia më e madhe ndodh prapë, sepse ju jeni, absolutisht, të paazhurnuar: jepet për Vjosën vetëm në qarkun e Gjirokastrës, se po kaloi pastaj te pjesa që e kap qarku i Fierit dhe qarku i Vlorës, ato janë të ndërgjegjësuar. Tani, ose janë të pandërgjegjësuar ata të qarkut të Gjirokastrës ose po shkon thjesht te drejtuesja politike e qarkut të Gjirokastrës që merr 75 milionë euro, pastaj merr 3 milionë euro?!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg145">Edhe diçka tjetër. Mbaj mend se e kemi bërë edhe në gjeografi: nëse nuk ju kujtohet, nëse ka një lum më të rrëmbyeshëm ndonjëherë, ai është lumi Drin. Hiqeni edhe këtë shprehjen: “lumi më i egër në Evropë dhe lumi i vetëm që ka ngelur”! Ka edhe proporcionalitet. Si mundet...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg146">Po pra, pa digat.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg147">Kishte tri diga. Sado janë paguar edhe gjobat nga buxheti i shtetit dhe janë hequr licencat për të mos u ndërtuar, ndërkohë, po bëj një analogji: lumi Drin, pavarësisht se kjo qeveri ka bërë nja 3-4 hidrocentrale, ka lëvizur një qytet, siç është ai i Kukësit apo i Hasit, apo të tjerë, po kërkon të ndërtojë edhe hidrocentralin e Skavicës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg148">A nuk kanë nevojë edhe qytetarët e asaj gjysme të lumit Drin që ka ngelur në Shqipëri, të mos marrim as 3 milionë euro, as 75 milionë euro, që bëjnë 78 milionë euro për një qark, t’ia dërgojmë për t’i ndërgjegjësuar?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg149">Ose si mund të jepen 78 milionë euro (15 dhe 3, 18 milionë euro) për ndërgjegjësim qytetarësh? Ku e ka luksin Shqipëria që të shpenzojë 18 milionë euro për ndërgjegjësim?!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg150">Imagjino se edhe ajo pjesa tjetër ka, po themi, disa kanale, ku di unë, që më duket një abuzim i pastër, që nuk shkon as 5% apo 10% në destinacion!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg151">Edhe një herë, kërkoj të di: sa është disbursuar huaja, e miratuar nga Banka Botërore, prej 75 milionë eurosh?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg152">Së dyti, çne ky 3 milionë euro, sepse aty kishim rreth 15 milionë euro që shkonte për konsulencë, për trajnim nxënësish, të rriturish, pensionistësh e kushdo qoftë aty?!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg153">Së treti, pse ky dallim edhe midis qarqeve ku kalon Vjosa, në qarkun e Fierit e të Vlorës, dhe shkon vetëm për Gjirokastrën?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg154">Fjala për ju.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u25" ana="#regular" who="#AL_PERS_GentiGazheli">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg155">Faleminderit, zoti deputet, për pyetjet!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg156">Për sa i përket pyetjes së dytë në lidhje me disbursimin, nuk kemi informacion, sepse nuk është në tagrin e Ministrisë së Mjedisit, për të parë kushtet e lëvrimit dhe pagesës së borxhit. Pra, ne përgjigjemi thjesht, sipas fushës së përgjegjësisë, për programet e mjedisit dhe mbrojtjes së tij. Pjesën e disbursimit të kredive e mbulon Ministria e Financave.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg157">Kështu që, nuk e kemi këtë informacion.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg158">Patjetër, mund të marrim...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u26" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg159">Faleminderit, zoti zëvendësministër!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u27" ana="#regular" who="#AL_PERS_GentiGazheli">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg160">Mund t’i kthejmë përgjigje...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u28" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg161">Mbaruat?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u29" ana="#regular" who="#AL_PERS_GentiGazheli">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg162">Akoma jo.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg163">Mund t’i kthejmë përgjigje pyetjes në një moment të dytë, patjetër, e shënova. Ia dërgojmë kryetarit të komisionit përmes e-mail-it, mund të vijë edhe vetë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg164">Në lidhje me pyetjen e tretë, në rastin në fjalë bëhet fjalë për programe vullnetarizmi dhe përmirësim i programeve vullnetare, aktivitete restaurimi habitatesh, mirëmbajtje shtigjesh, monitorim biodiversiteti, certifikim i guidave turistike, krijim i një sistemi certifikimi për guidat, trajnime, siguri dhe menaxhim vizitorësh. Pra, e gjithë shuma e parave që ju përmendni do të menaxhohet nga GIZ-i, që është një opinionbërës dhe politikëbërës shumë i fortë gjerman, një institucion ndërkombëtar.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg165">E di.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg166">Ministria e Mjedisit nuk menaxhon asnjë fond në këtë rast, është thjesht GIZ-i që e menaxhon projektin...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg167">Dhe jo vetëm.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg168">Pra, unë përmenda...</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u30" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg169">Faleminderit; pa hyrë në detaje!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg170">Komisioni ynë mbahet për konsensus.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u31" ana="#regular" who="#AL_PERS_GentiGazheli">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg171">Në mos gaboj, pyetja e parë kishte të bënte me marrjen e kredisë në vlerën 75 milionë euro nga Banka Botërore. Për këtë e patët fjalën?</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg172">Siç jua sqaroi kolegia drejtoreshë, bëhet fjalë për investim, jo për sensibilizim.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg173">Presupozova që përgjigjen e pyetjes së parë e ezauroi zonja.</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg174">Marrja e kredisë 75 milionë euro...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg175">Ah, për Drinin! Nuk e kam informacionin që Drini...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u32" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg176">Atëherë, për sqarim, Xhelal, të lutem: meqenëse kam qenë edhe unë në atë institucion, bëhet fjalë për lumin e vetëm të egër në Evropë. Pra, i vetmi lumë, që nga burimi deri në grykëderdhjen në det, nuk ka asnjë pengesë të bërë nga dora e njeriut. Prandaj lumi i Vjosës ka marrë një vëmendje të jashtëzakonshme nga të gjitha shoqatat dhe të gjitha institucionet që mbrojnë mjedisin, sepse ka ngelur i vetmi lumë i padëmtuar ende në Evropë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg177">Ndaj edhe qeveria shqiptare mori përgjegjësinë e madhe që ta kalonte lumin si park kombëtar, zonë e mbrojtur, për të mos lejuar që në shtratin e tij të kemi devijime.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg178">Natyrisht, kjo është një përpjekje jashtëzakonisht e vështirë, nuk është një detyrë që mjafton vetëm ta mbrosh dhe kjo mjafton, por, padyshim, ka shumë nevojë për përpjekje me dekada që ai të jetë një park natyror i vërtetë. Si fillim, kemi vënë gurin e parë të themelit: nuk kemi lejuar që aty të ndërtohen diga, hidrocentrale.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg179">Për sa i përket projektit që përmendi zëvendësministri dhe ju e kërkuat investimin e Bankës Botërore, do të fillojë përpjekjet, e thashë, me dekada, që të mos kemi derdhje të mbeturinave dhe dëmtim të lumit nga pikëpamja ekologjike. Pra, është një përpjekje jashtëzakonisht e vështirë. Të mos harrojmë se në atë lumë sot nuk kemi një apo dy zona urbane, kemi mbi katër qytete, që komunikojnë me atë lumë, që jetojnë me lumin; kemi një sërë komunash apo qendrash të banuara që komunikojnë me lumin; kemi një numër tejet të madh biznesesh që komunikojnë me lumin. Ndaj përpjekja, të thashë, është me dekada, nuk mund të kërkohet llogari se ku janë rezultatet, kur ai park kombëtar është shpallur vetëm para pak vitesh.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg180">Megjithatë, edhe unë kam një pyetje për përfaqësuesit e ministrisë: çfarë po bëhet me fillimin e këtyre masave që do ta ruajnë lumin?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg181">Natyrisht, ruajtja e lumit, mosbërja e digave, mosbërja e mbrojtjeve lumore sjell pasoja jo të vogla në grykëderdhjen e lumit të Vjosës. Përmbytjet që ne kemi tashmë vetëm në shtratin e lumit të Vjosës, vijnë nga mospasja e mbrojtjeve artificiale, pra të bëra nga dora e njeriut.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg182">Është e vërtetë ajo që thatë, se ka lumenj të tjerë të egër në Shqipëri, por nuk ka asnjë lum që të jetë pa mbrojtje. Në zonën e Veriut nuk ndodhin më përmbytje, sepse lumenjtë janë futur nën kontroll nëpërmjet digave, ndërsa Vjosa vazhdon të jetë një rrezik permanent për përmbytjen e tokave në atë zonë, sepse nuk ka mbrojtje artificiale. Prandaj, duhen bërë këto investime, që ajo pasuri, e cila tani është një pasuri botërore, lumi i fundit i egër në Evropë, pra pa ndërhyrje artificiale, të jetë një zonë e mbrojtur për zhvillimin turistik, për mbrojtjen e diversitetit dhe për të gjitha aspektet, që kanë të bëjnë me këtë fushë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg183">Pyetjet tuaja janë të drejta për sa i përket menaxhimit të fondeve dhe, siç ne e premtoi zëvendësministri, ne mund të kemi edhe një dëgjesë me ministrinë në javët në vazhdim, se çfarë është bërë me këto përgatitje, në kuadër edhe të fushës që ne mbulojmë, pra fushën e mbrojtjes së zonave rurale, zonave të mbjella, atyre çfarë tha ministri, dhe çfarë po bëhet në këtë aspekt, që lumi i Vjosës mos jetë vetëm një atraksion i bukur për shkencëtarët e mjedisit, por të jetë diçka përfituese për të gjithë Shqipërinë dhe për turizmin shqiptar, natyrisht edhe për komunitetet që jetojnë atje, që e kanë shumë të vështirë të jetojnë pa lumin e Vjosës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg184">Kështu që, ta mirëkuptojmë Ministrinë e Mjedisit, që ka një aspekt të kësaj përpjekjeje, por përpjekja është mbarevropiane, tashmë edhe mbarëbotërore, pasi shoqatat e mbrojtjes së mjedisit dhe ambientalistët e shikojnë si një mundësi të fortë mbrojtjen e këtij lumi, për ta pasur si destinacionin e lumit të fundit të padëmtuar në Evropë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg185">Fjalën e ka kërkuar zoti Gaxho, zoti Likaj, pastaj zoti Hasalla.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u33" ana="#regular" who="#AL_PERS_AgronGaxho">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg186">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg187">Në fakt, me të drejtë e thatë rëndësinë e madhe që ka lugina e Vjosës, prandaj edhe qeveria e bëri park kombëtar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg188">Zëvendësministri është i ri, por drejtoresha mund të na thotë diçka. Vjet, në qershor deri në korrik mediat patën goxha informacion për derdhje nga puset e naftës te zona e Gorishtit të përrenjve që derdhen në Vjosë. Nuk di më gjatë, sepse Vjosa ka ato resurse që ka, është e pasur me potenciale të jashtëzakonshme, qoftë kulturore dhe monumente natyre, realisht i ka potencialet për të qenë park kombëtar. Këto derdhjet nga puset e naftës e dëmtojnë goxha, qoftë parkun kombëtar, por dëmtojnë turizmin, sportin e raftingut, që të gjitha bashkitë po e promovojnë. Keni ndonjë informacion a janë marrë masa ndaj atyre subjekteve, që kanë pasur për detyrë të ruajnë rrjedhjet në përrenjtë anësorë që derdhen pastaj në lumin e Vjosës?</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg189">Ka qenë një fushatë mediatike një muaj e gjysmë, që e denonconte këtë fenomen të shëmtuar.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg190">Faleminderit!</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u34" ana="#regular" who="#AL_PERS_RamadanLikaj">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg191">Faleminderit, kryetar!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg192">Sigurisht, ju i bëtë një ekspoze të qartë, sepse zëvendësministri nuk mund të na thoshte diçka për faktin se është i ri në atë detyrë, nuk ka informacionin e duhur, por thjesht ka ardhur këtu për të mbrojtur një projekt, për të cilin nuk ka informacion. Pak më parë u tha se në këtë komision është miratuar, në një kohë që jam pjesë e këtij komisioni, dhe nuk e kemi një informacion të tillë. Për sa kohë që ne po shkojmë drejt Evropës, duhet të fillojmë nga Gjirokastra, nga aty ka qenë edhe xhaxhi Enver, sepse ka shumë bashki dhe kërkesa! Një qark aq i vogël...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg193">Një qark aq i vogël, me aq shumë popullsi ia vlen, në kuptimin e mirë të fjalës! Besoj se duhet të fillojmë nga Gjirokastra, pastaj avash-avash derisa të mbërrijmë në kryeqytet, ndërsa pjesën tjetër të Shqipërisë, Veriun, ta lëmë për një kohë tjetër!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg194">Mendoj se është e domosdoshme që ne t’i themi disa gjëra. Lumi Drin dihet sa i egër është, dihet sa është investuar dhe sa ka përfituar Shqipëria nga ky lum. Në atë pjesë ku ka ngelur Drini sot, nuk mendohet për asnjë lloj investimi, megjithëse flitet përditë se ne po shkojmë drejt Bashkimit Evropian. Bashkimi Evropian mund të jetë edhe në vitin 2029, që nuk e përmendni kurrë, por thoni vitin 2030, por mund të shkojë edhe në vitin 2037 apo në 2040-ën, mbetet për t’u parë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg195">Ne me GIZ-in kemi punuar për shumë vite dhe si ish-kryetar bashkie e njoh shumë mirë, e di sa korrektë e të saktë janë. E kuptoj shumë mirë që ministria nuk ka asnjë lloj përfitimi këtu. Për këtë jemi të qartë. Por, unë di që asnjë lloj projekti, as nga GIZ-i apo nga kushdo nuk miratohet në qoftë se nuk ofrohet nga institucionet tona. Pra, në rastin konkret është ministria ajo që e ka ofruar këtë projektide dhe e kuptojmë shumë mirë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg196">E rëndësishme është që të jeni transparentë dhe të mos e anashkaloni çdo gjë, duke thënë se Shqipëria po përfiton 3 milionë euro për këtë investim e të tjera si këto. Këtë dimë ta themi, e themi jashtëzakonisht bukur, por në të vërtetë Shqipëria nuk përfiton. Në qoftë se ne diskutojmë dhe themi: 75 milionë euro, çfarë do të bëhet me to? Kryetari i komisionit e tha, shyqyr që ju nxori nga balta, sepse ju nuk keni absolutisht asnjë informacion se çfarë do të ndodhë. Ai e shtjelloi shumë mirë, saktë edhe si ish-ministër në atë ministri. Kisha një pyetje të drejtpërdrejtë për kryetarin e komisionit: a ka vite që ka filluar ky projekt, zoti kryetar, të paktën na e thoni ju?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u35" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg197">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg198">Zoti Luku, pastaj përgjigjet zëvendësministri.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u36" ana="#regular" who="#AL_PERS_ArtanLuku">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg199">Projekti i mbrojtjes së luginës së Vjosës, duhet ta themi, është një fenomen që i kalon kufijtë e Shqipërisë. Nëse ne nuk do të kishim një sensibilizim përtej kufijve të Shqipërisë, për politikën shqiptare apo për politikat shqiptare ta harrojmë që do të kishim ndonjë projekt të tillë ose do të kishim ndonjë ligj për mbrojtjen e Vjosës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg200">Kështu që, sensibilizimi për Vjosën është një sensibilizim ndërkombëtar. Ne kemi parë artistë të ndryshëm që janë sensibilizuar me Vjosën.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg201">Pyetja ime është fare e thjeshtë: duke qenë se kemi këtë projekt, që do implementohet nëpërmjet GIZ-it, me sa kuptova, në vlerën 3 milionë euro, cilat janë pikat që projekti përputhet me projektin që ka të bëjë me kredinë që është marrë nga Banka Botërore? Nëse ka pika përputhje, pse ato 3 milionë euro, që do të përfitohen nga projekti i GIZ-it, të mos përdoren diku tjetër, gjithmonë në kuadrin e të njëjtit projekt për mbrojtjen e luginës së Vjosës? Nëse nuk ka pika përputhjeje, pse qeveria ose ministria juaj përkatëse të mos punojë që projekti i GIZ-it të ecë paralelisht, edhe pse në vlerë të vogël, me projektin e madh?</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u37" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg202">Fjala për përfaqësuesit e ministrisë.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u38" ana="#regular" who="#AL_PERS_GentiGazheli">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg203">Faleminderit për pyetjet!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg204">Në rast se rasti në fjalë bëhet për kredi, momenti që po flasim për këtë projekt, është donacion, nuk ka të bëjë fare me kredinë. Qeveria shqiptare nuk kthen asnjë lekë...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg205">Kanë fokuse të ndryshme. Pra, sensibilizim, ndërgjegjësim dhe krijimi i guidave turistike të certifikuara, ishte një ndër pikat...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg206">Ka pika të ndryshme të ndërgjegjësimit edhe të ndërtimit, kurse granti ka tjetër qasje.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u39" ana="#guest" who="#AL_PERS_ArtenidaDuraku">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg207">Do të bëj një sqarim për kredinë. Kredia, që ju sapo përmendët, ka në fokus kryesor ofrimin e shërbimeve publike për menaxhimin e mbetjeve të ngurta, për të adresuar mangësitë infrastrukturore dhe burimet e pamjaftueshme financiare, për të kaluar nga qasja lineare e menaxhimit të mbetjeve në praktikat më të mira të ekonomisë qarkulluese, duke vendosur më shumë fonde për kanalizimet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg208">Kurse projekti “Vjosa e Gjelbër”, që jemi duke diskutuar sot, ka tjetër qasje, duke pasur në konsideratë zhvillimin e potencialit turistik të Vjosës, me qasjen promjedisore, duke krijuar guida të certifikuara, që janë specifikisht për zonën e Vjosës, pra duke fuqizuar ekonominë lokale, dhe për ta përdorur Vjosën edhe si burim ekonomik, sepse nuk mund ta privojmë popullatën.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg209">Projekti i Bankës Botërore, që u ripërmend, është kredi e fokusuar te kanalizimet.</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u40" ana="#chair" who="#AL_PERS_BlendiKlosi">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg210">Faleminderit!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg211">Para se të kalojmë në votim, pa dyshim, e vlerësoj këtë përpjekje të institucionit që ju drejtoni për të gjetur sa më shumë donatorë.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg212">Siç e thashë, në bindjen time, por që ministria ka më shumë informacion, ky është një projekt afatgjatë, me dekada, pra mbrojtja e lumit Vjosë, por, së bashku me mbrojtjen, do të duhet që të punohet shumë edhe për eliminimin e të gjithë faktorëve, që e dëmtojnë natyrën në atë zonë. Thashë, është një ekuacion jashtëzakonisht i vështirë, sepse jeta e shumë qendrave të banuara, duke filluar nga qytetet e mëdha, si: Fieri, Tepelena, Gjirokastra, Përmeti, Këlcyra, zonat e tjera, por edhe të gjithë komunitetet e asaj zone nëpër njësitë administrative, jetojnë me lumin.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg213">Natyrisht, ka një përpjekje institucionale të qeverisë shqiptare për të reduktuar derdhjen e ujërave të ndotura në lumenj...</seg>
-          <vocal type="interruption">
-            <desc>Ndërhyrje pa mikrofon.</desc>
-          </vocal>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg214">Pa dyshim, reduktimin e plastikës, drejtoresha i di projektet që janë nisur për reduktimin e plastikës, por që nuk kanë pasur suksesin e nevojshëm.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg215">Fatkeqësisht, që nga lumi Lana edhe shumë lumenj të tjerë në Shqipëri, vazhdojnë të jenë ende venddepozitimi mbetjesh edhe kolektorë të ujërave të zeza, që i çojnë drejt deteve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg216">Në qoftë se do të kërkojmë një turizëm elitar edhe një jetë më cilësore në komunitetet tona, ky fenomen do të duhet që të shikohet. Prandaj, e falënderoj përfaqësuesin e ministrisë!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg217">Pa dyshim, shpreh dhe unë shqetësimin që ngritën të gjithë kolegët, jo vetëm kolegët e opozitës, për një bashkërendim institucional, jo vetëm të institucioneve shqiptare, por dhe të donatorëve, që përpiqen ta mbulojnë këtë fushë dhe këtë projekt madhor. Pse jo, një pjesë e madhe e këtyre fondeve të shkojnë në veprime konkrete dhe jo vetëm nëpër trajnime afatgjata, të vlefshme, por jo të efektshme në shumicën e rasteve.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg218">Kështu që, besoj se ministria do të jetë shumë e vëmendshme, që implementimin e këtij projekti ta shoqërojë me veprime konkrete në territor.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg219">Kalojmë në votimin e projektaktit.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg220">Kush është dakord në parim? Të gjithë dakord. Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg221">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg222">Kalojmë në votimin nen për nen.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg223">Neni 1. Pro? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg224">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg225">Neni 2. Pro? Kundër? Nuk ka. Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg226">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg227">Votojmë projektaktin në tërësi.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg228">Kush është dakord me projektaktin në tërësi? Të gjithë dakord. Kundër? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg229">Abstenim? Nuk ka.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg230">Miratohet.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg231">Shumë faleminderit, zoti zëvendësministër!</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg232">Ju lutem, në javët në vazhdim, kur ju ta keni më të kristalizuar, do të donim bënim një dëgjesë në komisionin tonë për efektet që vijnë nga projekti për zonën e Vjosës, pse jo për të gjithë lumenjtë në Shqipëri për sa i përket raportit me detyrën funksionale të komisionit tonë, pra për zhvillimin bujqësor në zonat përreth lumenjve, por edhe për zhvillimin rural; si do të ndikojnë këto politika që ju ndiqni, konkretisht politika e lumit të Vjosës, për zhvillimin rural të zonave përqark lumit të Vjosës.</seg>
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg233">Suksese në detyrën tuaj fisnike!</seg>
-        </u>
-        <u xml:id="ParlaMint-AL_2026-04-08-4.u41" ana="#regular" who="#AL_PERS_GentiGazheli">
-          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg234">Faleminderit, kryetar dhe zonja e zotërinj deputetë!</seg>
+        <u xml:id="ParlaMint-AL_2026-04-08-4.u20" ana="#chair" who="#AL_PERS_IgliHasani">
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg160">Faleminderit, zonja Dautllari!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg161">Faleminderit, zoti Barbullushi!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg162">Faleminderit, ambasadorë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg163">Siç e thashë në fillim, jeni nga kandidaturat më të mira që ka shërbimi i jashtëm. Ka qenë kënaqësi personale, por edhe profesionale, dua ta përsëris disa herë, puna me ju, pranë jush. Jam i bindur që edhe zëvendësministrja e ndan këtë mendim, kemi qenë së bashku në shumë momente, të cilat kanë pasur nevojë për mbështetjen tuaj dhe ajo ka qenë e menjëhershme, me rezultate shumë pozitive. Falë jush dhe shumë punonjësve të tjerë të Ministrisë së Jashtme, diplomatë apo dhe ata që nuk i përkasin trupit diplomatik, rezultatet janë aq pozitive, saqë diskutimet që po bëjmë sot dhe në të gjitha këto ditë, kanë të bëjnë vetëm e vetëm me nivelin dhe shpejtësinë e anëtarësimit të vendit tonë në Bashkimin Evropian.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg164">Gëzohem që do ta vazhdojmë bashkëpunimin në formate të tjera. Nëse kolegët nuk kanë çështje të tjera për të ngritur, ju falënderoj për prezantimet!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg165">Në përputhje me nenin 26, pika 4, të ligjit në fuqi, citoj: “Para emërimit të ambasadorit nga Presidenti i Republikës, Komisioni përgjegjës për Politikën e Jashtme organizon seancë dëgjimore me kandidatin për t’u emëruar ambasador dhe i përcjell Presidentit të Republikës opinionin për kandidaturën e propozuar”, ne do t’i dërgojmë Presidentit të Republikës opinionin me shkrim të këtij komisioni për kandidaturat.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg166">Ju faleminderit për praninë!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg167">I falënderoj kolegët për angazhimin dhe prezencën!</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg168">Mbledhja e radhës do t’ju njoftohet.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg169">Këtu e mbyll.</seg>
+          <seg xml:id="ParlaMint-AL_2026-04-08-4.seg170">Ditë të mbarë!</seg>
           <note type="comment">MBYLLET MBLEDHJA</note>
         </u>
       </div>

@@ -1,2 +1,24 @@
 speech_id,raw_label,normalized_label,person_id,role,confidence,reliability,notes
-ParlaMint-AL_2026-04-08-3.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2025-03-17-1.u17,Vlorë Jug,vlorë jug,,#regular,unresolved,Unsure,Unresolved speaker (not in persons.csv/listPerson; @who omitted; candidate=AL_PERS_VlorëJug)
+ParlaMint-AL_2025-06-04.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2025-10-15-1.u24,Luaçiano Boçi,luaçiano boçi,,#regular,unresolved,Unsure,Unresolved speaker (not in persons.csv/listPerson; @who omitted; candidate=AL_PERS_LucianoBoçi)
+ParlaMint-AL_2025-11-19-2.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2025-12-09-1.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2025-12-09-2.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2025-12-10-1.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2013-06-27.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2025-11-10-5.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-02-11-1.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2025-11-10-13.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-04-17-1.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-02-09-2.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-02-09-8.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-06-26-1.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-02-11-4.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-04-17-2.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-06-26-2.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-06-26-3.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-06-26-4.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-06-26-5.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-04-08-5.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
+ParlaMint-AL_2026-09-25.u1,,,,#regular,unresolved,Unsure,Narrative or chair transition without explicit speaker cue
